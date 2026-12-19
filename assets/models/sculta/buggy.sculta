@@ -1,0 +1,91 @@
+# Dune buggy "Riptide" - original beach kart hero vehicle (Z-up, metres, front = +Y)
+# Scene parts are exported as separate GLB nodes (wheels separate for spin animation).
+
+def teal(m, n) = m | mat(n, color=(0.05, 0.52, 0.56), metallic=0.25, roughness=0.35)
+def coral(m, n) = m | mat(n, color=(0.96, 0.34, 0.12), metallic=0.2, roughness=0.4)
+def cream(m, n) = m | mat(n, color=(0.93, 0.9, 0.82), metallic=0.35, roughness=0.35)
+def rubber(m, n) = m | mat(n, color=(0.055, 0.055, 0.065), roughness=0.92)
+def silver(m, n) = m | mat(n, color=(0.82, 0.84, 0.86), metallic=0.9, roughness=0.25)
+def steel(m, n) = m | mat(n, color=(0.5, 0.53, 0.57), metallic=0.9, roughness=0.3)
+def leather(m, n) = m | mat(n, color=(0.23, 0.14, 0.09), roughness=0.85)
+def lamp(m, n) = m | mat(n, color=(1.0, 0.9, 0.55), emissive=(1.0, 0.78, 0.35), emissive_strength=2.2, roughness=0.15)
+
+# ---------- chassis floor ----------
+chassis = box(1.24, 2.72, 0.16)
+  | bevel(vertical, 0.05)
+  | move(0, 0.0, 0.57)
+  | mat("buggy_steel", color=(0.5, 0.53, 0.57), metallic=0.9, roughness=0.3)
+
+# ---------- painted hull ----------
+_h1 = box(1.5, 2.3, 0.5)
+  | bevel(vertical, 0.2, segs=2)
+  | move(0, 0.05, 0.86)
+_h2 = box(1.16, 0.9, 0.34)
+  | bevel(vertical, 0.16, segs=2)
+  | move(0, 1.38, 0.76)
+_h3 = box(1.3, 0.62, 0.3)
+  | bevel(vertical, 0.12, segs=2)
+  | move(0, -1.02, 1.02)
+hull = [_h1, _h2, _h3] | mat("buggy_paint_teal", color=(0.05, 0.52, 0.56), metallic=0.25, roughness=0.35)
+
+# ---------- coral fenders ----------
+_f1 = box(0.56, 1.22, 0.2) | bevel(vertical, 0.1, segs=2) | move(-0.93, 1.1, 1.1)
+_f2 = box(0.56, 1.22, 0.2) | bevel(vertical, 0.1, segs=2) | move(0.93, 1.1, 1.1)
+_f3 = box(0.62, 1.5, 0.24) | bevel(vertical, 0.12, segs=2) | move(-0.97, -0.95, 1.36)
+_f4 = box(0.62, 1.5, 0.24) | bevel(vertical, 0.12, segs=2) | move(0.97, -0.95, 1.36)
+fenders = [_f1, _f2, _f3, _f4] | mat("buggy_paint_coral", color=(0.96, 0.34, 0.12), metallic=0.2, roughness=0.4)
+
+# ---------- roll cage ----------
+def bar(pts) = tube(pts, r=0.07)
+_cage_a = [
+  bar([(-0.6, 0.5, 1.08), (-0.58, 0.28, 1.86), (-0.58, -0.55, 1.88), (-0.62, -0.98, 1.14)]),
+  bar([(0.6, 0.5, 1.08), (0.58, 0.28, 1.86), (0.58, -0.55, 1.88), (0.62, -0.98, 1.14)]),
+  bar([(-0.58, 0.28, 1.86), (0.58, 0.28, 1.86)]),
+  bar([(-0.58, -0.55, 1.88), (0.58, -0.55, 1.88)]),
+  bar([(-0.62, -0.98, 1.14), (0.62, -0.98, 1.14)]),
+  bar([(-0.58, 0.28, 1.86), (0.58, -0.55, 1.88)])
+]
+cage = _cage_a | mat("buggy_cage_cream", color=(0.93, 0.9, 0.82), metallic=0.35, roughness=0.35)
+
+# ---------- seats & steering ----------
+_s1 = box(0.46, 0.52, 0.14) | bevel(vertical, 0.06) | move(-0.3, -0.02, 1.16)
+_s2 = box(0.46, 0.14, 0.54) | bevel(vertical, 0.05) | rot(-12, 0, 0) | move(-0.3, -0.3, 1.4)
+_s3 = box(0.46, 0.52, 0.14) | bevel(vertical, 0.06) | move(0.3, -0.02, 1.16)
+_s4 = box(0.46, 0.14, 0.54) | bevel(vertical, 0.05) | rot(-12, 0, 0) | move(0.3, -0.3, 1.4)
+seats = [_s1, _s2, _s3, _s4] | mat("buggy_seats_leather", color=(0.23, 0.14, 0.09), roughness=0.85)
+steering = torus(0.17, 0.04, segs=16, rings=8)
+  | rot(62, 0, 0)
+  | move(-0.3, 0.42, 1.36)
+  | mat("buggy_rubber", color=(0.055, 0.055, 0.065), roughness=0.92)
+
+# ---------- headlights ----------
+_lamp_l = cyl(0.13, 0.12, segs=16, axis=y) | move(-0.39, 1.84, 0.83)
+_lamp_r = cyl(0.13, 0.12, segs=16, axis=y) | move(0.39, 1.84, 0.83)
+headlights = [_lamp_l, _lamp_r] | mat("buggy_headlights", color=(1.0, 0.9, 0.55), emissive=(1.0, 0.78, 0.35), emissive_strength=2.2, roughness=0.15)
+
+# ---------- bumpers & exhausts ----------
+_bump_f = tube([(-0.62, 1.98, 0.67), (0.62, 1.98, 0.67)], r=0.07)
+_bump_r = tube([(-0.68, -1.5, 0.72), (0.68, -1.5, 0.72)], r=0.07)
+bumpers = [_bump_f, _bump_r] | mat("buggy_bumpers", color=(0.5, 0.53, 0.57), metallic=0.9, roughness=0.3)
+_ex_l = cyl(0.06, 0.55, segs=12, axis=y) | move(-0.44, -1.34, 1.08)
+_ex_r = cyl(0.06, 0.55, segs=12, axis=y) | move(0.44, -1.34, 1.08)
+exhausts = [_ex_l, _ex_r] | mat("buggy_exhausts", color=(0.5, 0.53, 0.57), metallic=0.9, roughness=0.3)
+
+# ---------- wheels (tires + rims as separate nodes) ----------
+def tire(cx, cy, cz, R, r, n) = torus(R, r, segs=24, rings=10)
+  | rot(0, 90, 0)
+  | move(cx, cy, cz)
+  | mat(n, color=(0.055, 0.055, 0.065), roughness=0.92)
+
+def rim(cx, cy, cz, R, w, n) = cyl(R, w, segs=16, axis=x)
+  | move(cx, cy, cz)
+  | mat(n, color=(0.82, 0.84, 0.86), metallic=0.9, roughness=0.25)
+
+tire_rl = tire(-0.98, -0.95, 0.62, 0.42, 0.2, "buggy_tire_rl")
+tire_rr = tire(0.98, -0.95, 0.62, 0.42, 0.2, "buggy_tire_rr")
+tire_fl = tire(-0.93, 1.12, 0.48, 0.32, 0.16, "buggy_tire_fl")
+tire_fr = tire(0.93, 1.12, 0.48, 0.32, 0.16, "buggy_tire_fr")
+rim_rl = rim(-0.98, -0.95, 0.62, 0.3, 0.34, "buggy_rim_rl")
+rim_rr = rim(0.98, -0.95, 0.62, 0.3, 0.34, "buggy_rim_rr")
+rim_fl = rim(-0.93, 1.12, 0.48, 0.23, 0.28, "buggy_rim_fl")
+rim_fr = rim(0.93, 1.12, 0.48, 0.23, 0.28, "buggy_rim_fr")

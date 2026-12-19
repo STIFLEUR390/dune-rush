@@ -1,0 +1,11 @@
+# Baril de chantier decoratif / obstacle (Z-up, metres, base z=0)
+
+barrel_body = cyl(0.46, 1.15, segs=24, z0=0)
+  | mat("barrel_coral", color=(0.92, 0.24, 0.14), metallic=0.25, roughness=0.4)
+
+_band1 = cyl(0.49, 0.14, segs=24, z0=0.2)
+_band2 = cyl(0.49, 0.14, segs=24, z0=0.8)
+barrel_bands = [_band1, _band2] | mat("barrel_cream", color=(0.96, 0.9, 0.78), metallic=0.2, roughness=0.45)
+
+barrel_lid = cyl(0.47, 0.08, segs=24, z0=1.15)
+  | mat("barrel_lid", color=(0.35, 0.37, 0.4), metallic=0.8, roughness=0.35)

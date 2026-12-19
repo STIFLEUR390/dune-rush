@@ -1,0 +1,39 @@
+# Palmier stylise basse poly (Z-up, metres, base z=0). Feuilles = noeuds separes (vent).
+
+def ring(n, r, cx, cy) = [(cx + r * cos(2 * pi * i / n), cy + r * sin(2 * pi * i / n)) for i in range(n)]
+
+trunk = loft([
+  (0.0, ring(10, 0.29, 0.0, 0.0)),
+  (0.45, ring(10, 0.25, 0.01, 0.0)),
+  (1.1, ring(10, 0.21, 0.05, 0.02)),
+  (1.9, ring(10, 0.18, 0.14, 0.04)),
+  (2.7, ring(10, 0.16, 0.27, 0.06)),
+  (3.3, ring(10, 0.15, 0.4, 0.08)),
+  (3.62, ring(10, 0.22, 0.45, 0.09))
+], segs=10) | mat("palm_trunk", color=(0.62, 0.45, 0.27), roughness=0.85)
+
+def leaf(ang, tilt, s, n) = sphere(1.0, segs=14, rings=7)
+  | scale(1.25 * s, 0.3 * s, 0.07 * s)
+  | move(0.95 * s, 0, 0)
+  | rot(0, tilt, 0)
+  | rot(0, 0, ang)
+  | move(0.45, 0.09, 3.58)
+  | mat(n, color=(0.16, 0.56, 0.24), roughness=0.6)
+
+frond_0 = leaf(0, 36, 1.0, "palm_leaf_a")
+frond_1 = leaf(45, 30, 0.96, "palm_leaf_b")
+frond_2 = leaf(90, 38, 1.0, "palm_leaf_a")
+frond_3 = leaf(135, 32, 0.94, "palm_leaf_b")
+frond_4 = leaf(180, 36, 1.0, "palm_leaf_a")
+frond_5 = leaf(225, 31, 0.96, "palm_leaf_b")
+frond_6 = leaf(270, 37, 1.0, "palm_leaf_a")
+frond_7 = leaf(315, 33, 0.95, "palm_leaf_b")
+
+frond_top_0 = leaf(20, 12, 0.62, "palm_leaf_c")
+frond_top_1 = leaf(110, 10, 0.6, "palm_leaf_c")
+frond_top_2 = leaf(200, 13, 0.62, "palm_leaf_c")
+frond_top_3 = leaf(290, 11, 0.6, "palm_leaf_c")
+
+_c1 = sphere(0.17, segs=12, rings=6) | move(0.32, -0.17, 3.4) | mat("palm_coconut", color=(0.33, 0.2, 0.1), roughness=0.8)
+_c2 = sphere(0.17, segs=12, rings=6) | move(0.58, 0.14, 3.38) | mat("palm_coconut", color=(0.33, 0.2, 0.1), roughness=0.8)
+_c3 = sphere(0.17, segs=12, rings=6) | move(0.42, 0.32, 3.42) | mat("palm_coconut", color=(0.33, 0.2, 0.1), roughness=0.8)

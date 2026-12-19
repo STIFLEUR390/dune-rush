@@ -1,0 +1,17 @@
+# Mystery item box (Z-up, metres), ~1.1 m cube, hovering pickup (origin centre).
+# Export GLB scene.
+
+item_cube = box(1.1, 1.1, 1.1)
+  | bevel(all, 0.16, segs=2)
+  | mat("item_box_candy", color=(1.0, 0.45, 0.16), metallic=0.25, roughness=0.35, emissive=(1.0, 0.35, 0.1), emissive_strength=0.35)
+
+# cream star emblem on -Y (front) and +Y (back) faces, standing proud of the surface
+_star = [((0.2 + 0.2 * (i % 2)) * cos(pi * i / 5 + pi / 2), (0.2 + 0.2 * (i % 2)) * sin(pi * i / 5 + pi / 2)) for i in range(10)]
+star_front = extrude2d(_star, z0=-0.03, z1=0.03)
+  | rot(90, 0, 0)
+  | move(0, -0.6, 0)
+  | mat("item_box_white", color=(1.0, 0.97, 0.88), roughness=0.4, emissive=(1.0, 0.95, 0.8), emissive_strength=0.35)
+star_back = extrude2d(_star, z0=-0.03, z1=0.03)
+  | rot(-90, 0, 0)
+  | move(0, 0.6, 0)
+  | mat("item_box_white", color=(1.0, 0.97, 0.88), roughness=0.4, emissive=(1.0, 0.95, 0.8), emissive_strength=0.35)

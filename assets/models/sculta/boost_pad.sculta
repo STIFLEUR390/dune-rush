@@ -1,0 +1,15 @@
+# Boost pad (Z-up, metres): flat tile, three glowing chevrons pointing +Y.
+# Export GLB scene.
+
+boost_base = box(1.9, 2.6, 0.06)
+  | bevel(vertical, 0.1, segs=2)
+  | move(0, 0, 0.03)
+  | mat("boost_base_teal", color=(0.04, 0.16, 0.22), metallic=0.3, roughness=0.45)
+
+def chevron(y, n) = extrude2d(
+  [(-0.55, y - 0.30), (0, y + 0.25), (0.55, y - 0.30), (0.55, y - 0.46), (0, y + 0.09), (-0.55, y - 0.46)],
+  z0=0.05, z1=0.095) | mat(n, color=(1.0, 0.8, 0.18), emissive=(1.0, 0.55, 0.06), emissive_strength=1.8, roughness=0.3)
+
+boost_chevron_a = chevron(0.72, "boost_chevron_a")
+boost_chevron_b = chevron(0.0, "boost_chevron_b")
+boost_chevron_c = chevron(-0.72, "boost_chevron_c")
