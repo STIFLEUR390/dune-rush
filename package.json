@@ -1,0 +1,24 @@
+{
+  "name": "dune-rush",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 5173",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "assets": "bash scripts/build-assets.sh"
+  },
+  "dependencies": {
+    "@pixi/3d": "^0.2.0",
+    "@pixi/sound": "^6.2.0",
+    "pixi.js": "^8.24.0"
+  },
+  "devDependencies": {
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}

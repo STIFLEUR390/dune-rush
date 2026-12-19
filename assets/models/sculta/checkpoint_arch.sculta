@@ -1,7 +1,7 @@
 # Arche de checkpoint / depart, portique bois + banniere (Z-up, metres, passage le long de Y, largeur X)
 
-_post_l = cyl(0.18, 3.9, segs=16, z0=0) | move(-2.6, 0, 0) | mat("arch_wood", color=(0.66, 0.44, 0.24), roughness=0.75)
-_post_r = cyl(0.18, 3.9, segs=16, z0=0) | move(2.6, 0, 0) | mat("arch_wood", color=(0.66, 0.44, 0.24), roughness=0.75)
+post_l = cyl(0.18, 3.9, segs=16, z0=0) | move(-2.6, 0, 0) | mat("arch_wood", color=(0.66, 0.44, 0.24), roughness=0.75)
+post_r = cyl(0.18, 3.9, segs=16, z0=0) | move(2.6, 0, 0) | mat("arch_wood", color=(0.66, 0.44, 0.24), roughness=0.75)
 arch_beam = box(5.9, 0.42, 0.8)
   | bevel(vertical, 0.12, segs=2)
   | move(0, 0, 4.05)
@@ -18,5 +18,5 @@ arch_sign_back = text3d("SURF", height=0.34, depth=0.06)
   | move(0, 0.26, 4.05)
   | mat("arch_sign_cream", color=(1.0, 0.94, 0.78), roughness=0.4, emissive=(0.8, 0.7, 0.45), emissive_strength=0.35)
 
-_cap_l = sphere(0.26, segs=14, rings=7) | move(-2.6, 0, 4.55) | mat("arch_cap_coral", color=(0.96, 0.36, 0.14), roughness=0.4)
-_cap_r = sphere(0.26, segs=14, rings=7) | move(2.6, 0, 4.55) | mat("arch_cap_coral", color=(0.96, 0.36, 0.14), roughness=0.4)
+cap_l = sphere(0.26, segs=14, rings=7) | move(-2.6, 0, 4.55) | mat("arch_cap_coral", color=(0.96, 0.36, 0.14), roughness=0.4)
+cap_r = sphere(0.26, segs=14, rings=7) | move(2.6, 0, 4.55) | mat("arch_cap_coral", color=(0.96, 0.36, 0.14), roughness=0.4)

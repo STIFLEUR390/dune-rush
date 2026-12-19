@@ -1,0 +1,12 @@
+# Piece basse (1 seul noeud GLB, un seul materiau or) : disque + jante + etoile 2 faces.
+# Verticale, face +/-Y, origine au centre (Z-up, metres).
+
+_face = cyl(0.34, 0.1, segs=18, axis=y)
+_rim = torus(0.34, 0.055, segs=18, rings=8) | rot(90, 0, 0)
+_pts = [((0.09 + 0.11 * (i % 2)) * cos(pi / 2 + pi * i / 5), (0.09 + 0.11 * (i % 2)) * sin(pi / 2 + pi * i / 5)) for i in range(10)]
+_star_shape = extrude2d(_pts, z0=-0.02, z1=0.02)
+_star_f = _star_shape | rot(-90, 0, 0) | move(0, 0.07, 0)
+_star_b = _star_shape | rot(90, 0, 0) | move(0, -0.07, 0)
+
+coin = [_face, _rim, _star_f, _star_b]
+  | mat("coin_gold", color=(1.0, 0.78, 0.12), metallic=0.85, roughness=0.25, emissive=(1.0, 0.6, 0.05), emissive_strength=0.35)
