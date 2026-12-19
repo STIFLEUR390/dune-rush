@@ -75,11 +75,13 @@ export function stepKart(kart: Kart, input: InputState, track: Track, dt: number
     kart.driftTier = 0;
   }
   if (kart.drifting) {
-    if (!input.drift || Math.abs(steerIn) < 0.1 || Math.abs(kart.speed) < 6.5) {
+    // Le drift reste actif tant qu'on maintient la touche (le contre-braquage
+    // redresse la trajectoire sans interrompre la charge).
+    if (!input.drift || Math.abs(kart.speed) < 6.5) {
       endDrift(kart, events, true);
     } else {
       // En sable, la charge plafonne au palier 1 (GDD §4)
-      if (kart.onRoad || kart.driftTier < 1) kart.driftCharge += dt;
+      if (Math.abs(kart.speed) > t.driftMinSpeed && (kart.onRoad || kart.driftTier < 1)) kart.driftCharge += dt;
       const tier = kart.driftCharge >= t.driftTier2 ? 2 : kart.driftCharge >= t.driftTier1 ? 1 : 0;
       if (tier > kart.driftTier) {
         kart.driftTier = tier;

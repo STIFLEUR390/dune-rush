@@ -14,6 +14,7 @@ declare global {
     __duneRush?: {
       getState: () => Record<string, unknown>;
       debugFinish: () => void;
+      debugGiveItem: (kind: 'turbo' | 'ball' | 'oil') => void;
       scene: GameScene;
       track: Track;
       save: SaveData;
@@ -340,6 +341,10 @@ async function boot(): Promise<void> {
       const events = drainEvents(race);
       handleEvents(events);
       scene.applyEvents(events, race, save.settings.reduceMotion);
+      if (race.phase === 'racing' && phase === 'countdown') {
+        phase = 'racing';
+        ui.setPhase('racing');
+      }
       if (race.phase === 'finished' && phase === 'racing') onRaceFinished();
     }
 
@@ -411,7 +416,18 @@ async function boot(): Promise<void> {
     }),
     debugFinish: () => {
       if (race && phase === 'racing') {
+        const p = race.player;
+        p.finished = true;
+        p.finishTime = Math.max(race.time, 5);
+        p.lapsDone = race.totalLaps;
+        p.lap = race.totalLaps;
+        if (p.bestLap === null) p.bestLap = p.finishTime;
         finishRaceNow(race);
+      }
+    },
+    debugGiveItem: (kind: 'turbo' | 'ball' | 'oil') => {
+      if (race && !race.player.finished && race.player.items.length < 2) {
+        race.player.items.push(kind);
       }
     },
     scene,

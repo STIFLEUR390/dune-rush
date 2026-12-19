@@ -799,6 +799,21 @@ input:focus-visible {
   pointer-events: none;
 }
 
+.hud-or-touch-spacer {
+  display: none;
+}
+
+#ui.touch-mode .hud-bottom {
+  bottom: 168px;
+}
+
+@media (max-width: 760px) {
+  #ui.touch-mode .hud-bottom {
+    bottom: 172px;
+    padding: 0 12px;
+  }
+}
+
 @media (max-width: 760px) {
   .card {
     padding: 20px 18px;

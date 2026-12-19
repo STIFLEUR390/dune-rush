@@ -89,6 +89,7 @@ function isSoftwareRenderer(): boolean {
     if (!gl) return true;
     const ext = gl.getExtension('WEBGL_debug_renderer_info');
     const name = ext ? String(gl.getParameter(ext.UNMASKED_RENDERER_WEBGL)) : String(gl.getParameter(gl.RENDERER));
+    gl.getExtension('WEBGL_lose_context')?.loseContext();
     return /swiftshader|llvmpipe|software|basic render/i.test(name);
   } catch {
     return false;
@@ -110,7 +111,7 @@ export async function createGameScene(container: HTMLElement): Promise<GameScene
     resizeTo: window,
     background: '#8fd3ff',
     antialias: !softwareRenderer,
-    resolution: softwareRenderer ? 1 : Math.min(window.devicePixelRatio || 1, 2),
+    resolution: softwareRenderer ? 0.5 : Math.min(window.devicePixelRatio || 1, 2),
     autoDensity: true,
     preference,
   } as const;

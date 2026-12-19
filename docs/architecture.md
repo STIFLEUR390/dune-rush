@@ -62,11 +62,13 @@ La carte `title`/`select` affiche le buggy d'aperçu et une caméra orbitale.
 
 - Accélération : vitesse cible `26 m/s` route, `19` hors-piste, `34` en boost
   (`× speedMul` IA), accél 14, frein 24, drag 4,5/9.
-- Direction : `heading += steer × clamp(|v|/9, 0.15..1) × 1.9 × multiplicateurs`
-  (drift ×1.35 route, air ×0.35, marche arrière inversée).
-- Drift : déclenché si touche drift + vitesse > 9 + `|steer| > 0.15` + au sol.
-  Charge continue (bloquée au-delà du palier 1 hors-piste) : palier 1 à 0,6 s,
-  palier 2 à 1,4 s. Relâche → boost 0,5 s / 1,0 s. Mur/impact → pas de boost.
+- Direction : `heading += steer × clamp(|v|/9, 0.15..1) × 1.65 × multiplicateurs`
+  (drift ×1.2 route, air ×0.35, marche arrière inversée).
+- Drift : déclenché si touche drift + vitesse > 9 + `|steer| > 0.15` + au sol ;
+  reste actif tant que la touche est maintenue et que la vitesse > 6,5 (le
+  contre-braquage redresse sans interrompre la charge). Charge continue (bloquée
+  au-delà du palier 1 hors-piste) : palier 1 à 0,6 s, palier 2 à 1,4 s.
+  Relâche → boost 0,5 s / 1,0 s. Mur/impact → pas de boost.
 - Rampe : dans `|Δs| < 2,4 m`, `|lateral| < 2,2 m`, vitesse > 6 → `vy = 7,2`,
   gravité 18, atterrissage sans dégâts (+ événement `land`).
 - Boost pads : `boostTime = 1,2 s`, cooldown 0,6 s.

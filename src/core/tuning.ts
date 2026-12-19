@@ -11,8 +11,8 @@ export const TUNING = {
   offRoadDrag: 9,
 
   // Direction / drift
-  turnRate: 1.9,
-  driftTurnMultiplier: 1.35,
+  turnRate: 1.65,
+  driftTurnMultiplier: 1.2,
   driftMinSpeed: 9,
   driftTier1: 0.6,
   driftTier2: 1.4,

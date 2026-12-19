@@ -8,15 +8,19 @@ Ce fichier complète `~/.config/opencode/AGENTS.md` (global).
 - **Dune Rush** : jeu de course kart arcade dans le navigateur, style *Beach
   Buggy Racing*, avec une IP originale (buggy « Riptide », circuit « Plage des
   Surfers », power-ups « coquillage d'or », etc.).
-- **État au 2026-12-19** : cadrage produit fait (`docs/gdd.md`), recherche
-  écrite (`docs/recherche-et-assets.md`), 4 images de référence et 8 modèles
-  3D GLB prêts. **Pas encore de code de jeu** (`package.json` à créer par la
-  tâche Kaneo n°3).
-- **Stack cible** : Vite + TypeScript strict + PixiJS `8.24` (rendu + HUD 2D),
-  `@pixi/3d` `0.2.0` pour la 3D (WebGPU → WebGL2), `@pixi/sound`, Vitest.
-  `@pixi/3d` étant en 0.x, un spike (tâche n°2) doit le valider avant
-  engagement ; repli : Three.js ou rendu 2D.
+- **État au 2026-12-19** : **vertical slice jouable et déployé** (GitHub
+  Pages). GDD, recherche, ADR, architecture, QA et backlog V2 sont dans `docs/`.
+  Le jeu inclut course 3 tours, 4 IA, drift/mini-turbo, turbo start, 3
+  power-ups, menus/HUD, audio synthétisé, sauvegarde locale, tactile mobile.
+- **Stack réelle** : Vite + TypeScript strict + PixiJS `8.24` (rendu + DOM
+  overlay pour HUD/menus) + `@pixi/3d` `0.2.0` (WebGPU → WebGL2), Vitest.
+  Physique arcade custom (pas de WASM). Ombres désactivées, modèles allégés
+  (`palm_low`, `coin_low`). Voir `docs/adr-rendu.md`.
+- **Commandes** : `npm run dev`, `npm test` (25 tests), `npm run build`
+  (`tsc --noEmit` + Vite), `npm run preview`, `npm run assets` (Sculta).
 - **Remote** : `origin` = `https://github.com/STIFLEUR390/dune-rush` (public).
+  Site : `https://stifleur390.github.io/dune-rush/` (workflow
+  `.github/workflows/deploy.yml`, publication automatique sur `main`).
 
 ## 2. Arborescence
 
@@ -25,12 +29,32 @@ AGENTS.md
 README.md
 docs/gdd.md                  # Game Design Document + périmètre vertical slice
 docs/recherche-et-assets.md  # recherche BBR, décisions, commandes, coûts
+docs/adr-rendu.md            # décision rendu/physique (PixiJS + @pixi/3d)
+docs/architecture.md         # modules, formules, boucle, rendu
+docs/qa.md                   # preuves de tests et parcours agent-browser
+docs/backlog-v2.md           # suite priorisée hors-scope MVP
+index.html / src/            # jeu TypeScript (core/, game/, render/, ui.ts, main.ts)
+tests/                       # 25 tests Vitest
+scripts/build-assets.sh      # pipeline Sculta -> GLB + aperçus
 assets/models/sculta/*.sculta# scripts sources des modèles 3D
 assets/models/glb/*.glb      # exports prêts pour le moteur
 assets/models/previews/*.png # rendus studio (références visuelles)
 references/                  # key art, concept buggy, maquette gameplay, icônes
 .agents/skills/sculta/SKILL.md
+.github/workflows/deploy.yml # build + tests + déploiement GitHub Pages
 ```
+
+## 2 bis. Points d'entrée du code
+
+- `src/main.ts` : boot, `setPhase()`, ticker (dt ≤ 0,1 s), événements, audio,
+  `window.__duneRush` (diagnostic QA + `debugFinish()` / `debugGiveItem()`).
+- `src/game/tuning.ts` : toutes les constantes de game feel.
+- `src/render/scene.ts` : PixiJS/`@pixi/3d`, détection rendu logiciel,
+  résolution 0.5 en SwiftShader, modèles, caméra, particules, qualité adaptative.
+- `src/ui.ts` + `src/styles.css` : écrans DOM, HUD, mini-carte canvas, tactile.
+- Pièges : importer `@pixi/3d` avant `app.init()` ; ne pas réintroduire
+  `receiveShadow`/`castShadow` sans vérifier les perfs headless ; `import
+  './styles.css'` exige `src/vite-env.d.ts` ; `?` interdit dans `text3d` Sculta.
 
 ## 3. Kaneo — suivi des tâches
 
