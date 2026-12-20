@@ -18,6 +18,17 @@ noms, personnages, circuits, items, musiques ou assets.
   visuels et règles (buggy « Riptide », circuit « Plage des Surfers », items
   « Turbo », « Boule de plage », « Huile », etc.).
 
+## Source communautaire principale
+
+Le wiki communautaire **Beach Buggy Racing Wiki** (Fandom,
+`beachbuggyracing.fandom.com`) a été parcouru le 20/12/2026 via son API
+MediaWiki (109 pages : power-ups, pilotes et capacités spéciales, circuits,
+astuces « Pro Tips », modes de jeu, etc.). Les informations issues de cette
+source communautaire sont signalées « (Fandom) » dans les pages ; elles
+complètent les fiches officielles Vector Unit et sont recoupées quand c'est
+possible. Il existe aussi un wiki Fandom distinct pour BBR2
+(`beachbuggyracing2.fandom.com`).
+
 ## Sommaire
 
 | Page | Contenu |

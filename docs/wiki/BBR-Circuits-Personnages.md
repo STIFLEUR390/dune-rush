@@ -2,6 +2,18 @@
 
 ## 1. Les mondes et thèmes de circuits
 
+### Liste des 15 circuits de Beach Buggy Racing (BBR1, Fandom)
+
+*Shark Harbor*, *Crab Cove*, *Dino Jungle*, *Fiesta Village*, *Spooky Shores*,
+*Tiki Temple*, *Mushroom Grotto*, *Aquarius*, *Paradise Beach*, *Glacier
+Gulch*, *Fire & Ice*, *Misty Marsh*, *Red Planet*, *Blizzard Vale*, *Death Bat
+Alley*.
+
+Chaque circuit comporte des **raccourcis** (parfois plusieurs ; le wiki Fandom
+en liste par exemple 2 pour *Dino Jungle*) et des indices sont glissés dans les
+caméras d'introduction (astuce « Pro Tips »). Les circuits sont regroupés en
+séries/coupes dans la carrière (voir [BBR-Mecaniques](BBR-Mecaniques.md)).
+
 La série commence sur une **plage tropicale** mais explore vite des univers
 variés et volontairement loufoques. Les fiches officielles et les guides de
 circuits citent notamment :
@@ -41,18 +53,41 @@ circuits citent notamment :
 
 ## 3. Personnages (BBR)
 
-- Pilotes emblématiques : **Rez** (figure de proue de la série), **Leilani**,
-  **Beach Bro** (premier héros de *Blitz*), **Roxie Roller**, **Disco Jimmy**,
-  **Benny**, **B'Zorp**, **McSkelly**, **Mikka**, **Beat Bot**, **Clutch**,
-  **Cmdr. Nova**, **Oog-Oog**, **El Zipo**, **Mr. Happy**…
+### Pilotes et capacités spéciales (BBR1, Fandom)
+
+| Pilote | Capacité spéciale | Effet (résumé Fandom) |
+|---|---|---|
+| **Rez** | *Burning Rubber* | Boost 5 s + traînée de feu qui brûle/arrête les poursuivants |
+| **Beach Bro** | *Ball Blaster* | Le kart rebondit (tunnels, virages serrés) |
+| **Leilani** | *Flower Power* | Boost 5 s + traînée de fleurs qui ralentit |
+| **B'Zorp** | *Telezorp* | Arrête le pilote devant et échange sa place avec lui |
+| **Roxie Roller** | *Derby Dash* | Bond / envol |
+| **Oog-Oog** | — | Pilote préhistorique de BBR1 (détails de capacité à recouper) |
+| **El Zipo** | *Off the Ropes* | Boost + invincibilité ~10 s |
+| **Disco Jimmy** | *Dance Fever* | Capacité de disco (détail non documenté sur Fandom) |
+| **McSkelly** | *Ghost Drive* | Conduite fantôme |
+| **Benny** | *Carrot Cannon* | Canon à carottes automatique |
+
+- **Obtention** : dans BBR1, les pilotes se débloquent en battant les boss de
+  la carrière (ex. Leilani après *Easy Street*, Beach Bro après *Coconut Cup*)
+  ou s'achètent avec des gemmes (Fandom). Mr. Happy, inachevé dans BBR1,
+  devient jouable dans BBR2.
+- **BBR2** ajoute notamment **Mikka** (*Monster Munch*), **Beat Bot**,
+  **Clutch**, **Cmdr. Nova**, **Leeta**, **Lambini** (?), etc. — le wiki Fandom
+  BBR2 en liste une quinzaine.
 - Chaque pilote a une **personnalité** (surfeur, robot, alien, squelette,
-  monstre) et une **capacité spéciale** liée à son thème (téléportation,
-  traces de feu, sort tiki, etc. — exemples cités pour BBR1).
-- Dans BBR2, recruter des pilotes fait partie de la progression ; chacun
-  apporte une capacité spéciale et un style de jeu.
+  monstre) et une **capacité spéciale** liée à son thème, soumise à une jauge
+  de charge (ex. Rez : ~15 s de charge pour 5 s d'effet ; Beach Bro : ~5 s de
+  charge).
 - Les véhicules (40+ dans BBR2) vont du **buggy de plage** aux monster trucks,
-  muscle cars, pickups, voitures de course et rovers lunaires ; peintures,
+  muscle cars, pickups, voitures de course et rovers lunaires (ex. *Rock
+  Stomper*, *Rally Pro*, *Lambini*, *Lambini GT*, *Lunar Rover*) ; peintures,
   finitions et autocollants permettent de personnaliser sa collection.
+- **Stats de voiture (BBR1, Fandom)** : vitesse max, accélération, maniabilité
+  et **résistance** (permet de traverser les obstacles sans ralentir). Les
+  améliorations s'achètent avec des pièces ; une fois toutes les améliorations
+  d'un palier faites, on monte la voiture de niveau (**250HP, 500HP,
+  1000HP**), ce qui ouvre de nouveaux événements.
 
 ## 4. Ce que Dune Rush reprend et ce qu'il crée
 

@@ -43,6 +43,35 @@ de physique joyeuse et d'humour tropical.
 6. **Accessibilité** : prise en main immédiate, auto-accélération optionnelle,
    difficulté réglable, handicaps pour jouer à niveaux différents.
 
+## Détails complémentaires (Fandom)
+
+- **Studio** : Vector Unit est un studio américain fondé en **décembre 2007**
+  par **Ralf Knoesel** et **Matt Small** (connus auparavant pour *Hydro Thunder
+  Hurricane* chez Vector Unit et *Blood Wake*).
+- **Dates précises** :
+  - *Beach Buggy Blitz* : Android Tegra le 2 septembre 2012, Google Play le
+    6 septembre 2012, iOS le 10 octobre 2012, BlackBerry 10 le 1er février 2013.
+  - *Beach Buggy Racing* : Android/iOS le 16 septembre 2014 ; Windows le
+    3 novembre 2014 ; Xbox One et PS4 le 29 mai 2015 (PS4 Europe le 2 juillet
+    2015) ; Nintendo Switch le 14 septembre 2017.
+  - *Beach Buggy Racing 2* : Android le 18 décembre 2018, iOS le 19 décembre
+    2018 ; Steam, PS4 et Xbox le 16 mars 2021 ; Switch le 17 mars 2021.
+    *Island Adventure* est le nom de la version premium console/PC de BBR2 ;
+    *BBR2: Auto* existe pour Android Automotive OS.
+- **Chiffres BBR1 (Fandom)** : 15 circuits, 6 modes de jeu, 10 pilotes jouables,
+  25+ power-ups (la description Google Play en annonce « plus de 25 » ; le wiki
+  Fandom en liste 27, dont 8 débloqués au départ et les autres achetables avec
+  des gemmes).
+- **Moteur** : « Vector Engine » ; la fiche BBR2 cite aussi NVIDIA PhysX pour
+  la physique.
+- **Série animée** : *Beach Buggy Adventures*, série web comique produite par
+  Future Brain Media avec Vector Unit (2 saisons listées sur Fandom), avec Rez,
+  Leilani et le reste de l'équipage.
+- **Personnages clés** : Rez (pilote mascotte, capacité *Burning Rubber*),
+  Leilani, Beach Bro, Roxie Roller, Disco Jimmy, Benny, B'Zorp, McSkelly,
+  Oog-Oog, El Zipo (BBR1) ; Mikka, Beat Bot, Clutch, Cmdr. Nova, Mr. Happy…
+  (BBR2). Voir [BBR-Circuits-Personnages](BBR-Circuits-Personnages.md).
+
 ## Ce qu'on retient pour Dune Rush
 
 - Le **kart 3D arcade lisible** est le cœur : pas besoin de simulation

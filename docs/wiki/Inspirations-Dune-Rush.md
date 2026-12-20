@@ -32,7 +32,8 @@ Dune Rush. Chaque ligne est reliée à une tâche Kaneo.
 | Raccourcis et hazards | Raccourcis cachés, rampes, créatures | Circuits à lignes multiples | 1 raccourci risqué par circuit, tremplin, barils, hazards originaux | n°27, n°34 |
 | Coupes et classes | Championnats, difficultés, handicaps | Coupes de 4, 50→200cc, Miroir | Coupe Lagon (4 circuits), 4 classes de vitesse, difficulté réglable, Miroir en extension | n°34 |
 | Modes hors-ligne | Aventure, Drift Attack, défis, écran partagé | Grand Prix, Time Trial + ghost, Bataille, écran partagé | Aventure/Carrière, Contre-la-montre + fantôme local, Drift Attack, écran partagé 2 joueurs | n°36 |
-| Règles personnalisées | Game Crafting (règles, modificateurs) | Options de course | Mode « règles personnalisées » local en V3 | n°45 |
+| Règles personnalisées | Game Crafting (règles, modificateurs) | Options de course | Mode « règles personnalisées » local (Low Gravity, Big Tires, fausse boîte, nombre de tours) en V3 | n°45 |
+| Améliorations de véhicule | Stats vitesse/accélération/handling/strength, paliers 250/500/1000HP (Fandom) | Combinaisons personnage/véhicule | Reporté en V3 : customisation légère par pièces sans déséquilibrer, pas de F2P | n°45 |
 | Accessibilité | Auto-accélération, difficulté, handicaps | Smart Steering, auto-accél. | Auto-accélération, aide trajectoire option, réduction des effets, remapping, haptique optionnelle | n°31, n°39 |
 | Écran partagé local | 2–4 joueurs (jusqu'à 8 en règles perso) | Jusqu'à 4 joueurs | 2 joueurs locaux au lancement Godot | n°36 |
 | Online / réseau | Tournois en ligne dans BBR2 | Modes en ligne | **Hors périmètre définitif** — aucun serveur, aucun compte | — |

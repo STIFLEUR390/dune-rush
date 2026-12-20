@@ -51,10 +51,44 @@ aucun texte long n'est reproduit).
   susceptible d'évoluer avant la 1.0) :
   https://pixijs.com/blog/pixi-3d-open-beta
 
+## Wiki communautaire Beach Buggy Racing (Fandom)
+
+Pages consultées le 20/12/2026 via l'API MediaWiki du wiki (109 pages
+récupérées) :
+
+- Accueil : https://beachbuggyracing.fandom.com/wiki/Beach_Buggy_Racing_Wiki
+- *Beach Buggy Racing* : https://beachbuggyracing.fandom.com/wiki/Beach_Buggy_Racing
+- *Beach Buggy Racing 2* : https://beachbuggyracing.fandom.com/wiki/Beach_Buggy_Racing_2
+- *Beach Buggy Blitz* : https://beachbuggyracing.fandom.com/wiki/Beach_Buggy_Blitz
+- Vector Unit : https://beachbuggyracing.fandom.com/wiki/Vector_Unit
+- Drivers : https://beachbuggyracing.fandom.com/wiki/Drivers
+- Powerups : https://beachbuggyracing.fandom.com/wiki/Powerups
+- Boost : https://beachbuggyracing.fandom.com/wiki/Boost
+- Tracks : https://beachbuggyracing.fandom.com/wiki/Tracks
+- Shortcut : https://beachbuggyracing.fandom.com/wiki/Shortcut
+- Playing Modes : https://beachbuggyracing.fandom.com/wiki/Playing_Modes
+- Rules (règles du wiki, pas du jeu) : https://beachbuggyracing.fandom.com/wiki/Rules
+- Pro Tips : https://beachbuggyracing.fandom.com/wiki/Pro_Tips
+- Capacités spéciales, ex. : https://beachbuggyracing.fandom.com/wiki/Burning_Rubber ,
+  https://beachbuggyracing.fandom.com/wiki/Flower_Power ,
+  https://beachbuggyracing.fandom.com/wiki/Ball_Blaster
+- Power-ups détaillés (exemples) : https://beachbuggyracing.fandom.com/wiki/Fireball ,
+  https://beachbuggyracing.fandom.com/wiki/Oil_Slick ,
+  https://beachbuggyracing.fandom.com/wiki/Dodgeball_Fury ,
+  https://beachbuggyracing.fandom.com/wiki/Low_Gravity ,
+  https://beachbuggyracing.fandom.com/wiki/Basic_Shield
+- Wiki Fandom distinct pour BBR2 : https://beachbuggyracing2.fandom.com/
+
 ## Notes
 
 - Les pages communautaires (Fandom, guides de raccourcis) sont utilisées comme
   pistes ; les chiffres clés (dates, nombres de circuits/pilotes/power-ups)
   sont croisés avec les fiches Vector Unit et les sources encyclopédiques.
+- Les informations marquées « (Fandom) » dans le wiki viennent de
+  `beachbuggyracing.fandom.com` (source communautaire, non officielle) : dates
+  de sortie détaillées, liste des 15 circuits BBR1, 27 power-ups BBR1, 10
+  pilotes BBR1 et leurs capacités, astuces « Pro Tips », déroulement des
+  carrières/HP, effets des items. Elles peuvent contenir des erreurs ou des
+  approximations ; en cas de doute, recouper avec Vector Unit.
 - Les mécaniques de Mario Kart citées sont des règles de jeu génériques ; seuls
   des faits publics et des résumés sont utilisés.

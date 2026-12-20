@@ -29,6 +29,62 @@ dans Dune Rush** : on s'inspire des rôles et des façons de les combiner.
   officielles ; on retient surtout la **variété des rôles** (projectile,
   piège, boost, pneus modifiés, chaîne d'éclairs, essaim, etc.).
 
+## 1 bis. Catalogue détaillé BBR1 (Fandom)
+
+Le wiki Fandom recense **27 power-ups** dans *Beach Buggy Racing* (8 débloqués
+au départ, les autres achetés avec des gemmes). Synthèse des effets décrits
+par la communauté — à lire comme un panorama de **rôles** à réinventer, pas
+comme une liste à recopier :
+
+| Power-up (BBR1) | Rôle | Effet résumé (Fandom) |
+|---|---|---|
+| **Boost** *(+ Boost Juice en BBR2)* | Mobilité | Accélération et vitesse max augmentées ~3 s ; surtout efficace au sol ; se combine bien avec le drift en virage serré |
+| **Basic Shield** | Défensif | Protège ~6 s contre les attaques par power-up |
+| **Oil Slick** | Piège | Flaque d'huile : les adversaires qui roulent dessus glissent ; redoutable dans un virage serré sans mur |
+| **Fireball** | Offensif de zone | Boule de feu explosive au contact ; peut éliminer plusieurs IA ; peut aussi vous toucher si l'explosion est trop proche |
+| **Dodgeball Fury** | Offensif à rebonds | Trois balles tirées (une devant, deux à ±45°) qui rebondissent sur les murs et éliminent les karts touchés |
+| **Firework** | Projectile | Fusée horizontale qui ajuste sa hauteur à la piste et élimine le pilote touché (sauf bouclier) |
+| **Freeze Ray** | Contrôle | Rayon devant qui gèle ~5 s : contrôle difficile, le kart touché tremble et peut se briser dans un obstacle |
+| **Tiki Seeker** | Projectile guidé | Poursuit le concurrent le plus proche devant et le désactive temporairement |
+| **Tiki Curse** | Gêne / contrôle | Esprits tiki qui masquent la vision des adversaires devant ~9 s |
+| **Lightning Strike** | Offensif en chaîne | Éclair qui frappe un adversaire devant puis rebondit sur les adversaires proches |
+| **Death Bat** | Frappe du leader | Chauve-souris qui vise et élimine le premier, ainsi que ceux qui se trouvent sur sa trajectoire (très punitif) |
+| **Confusion** *(+ Haze of Confusion en BBR2)* | Gêne | Rend les adversaires étourdis ~3 s (inversion gauche/droite) |
+| **Low Gravity** | Chaos / modificateur | Gravité réduite ~5 s : sauts plus hauts, collisions qui rebondissent, conduite flottante difficile |
+| **Big Tires** | Utilitaire | Pneus géants ~5 s : franchit les petits obstacles et garde la stabilité hors-piste |
+| **Spiked Tires** | Utilitaire | Adhérence sur les sols glissants (glace) |
+| **Angry Bull** | Offensif / brise-tout | ~5 s : élimine les pilotes touchés et traverse les obstacles sans ralentir |
+| **Police Chase** | Boost défensif | Boost d'accélération et de vitesse max + invulnérabilité aux ralentissements et effets négatifs ; très utilisé par les IA |
+| **Ball and Chain** | Ralentissement | Grosse boule à chaîne qui ralentit temporairement le kart |
+| **Dyn-O-Mite** | Offensif explosif | Explosifs pour semer le chaos |
+| **Earth Strike** | Offensif de zone | Frappe sonique qui fissure le sol |
+| **Remote Control** | Contrôle | Prend le contrôle du pilote juste devant pendant ~5 s |
+| **Fake Powerup** | Piège | Fausse sphère de power-up (point d'interrogation à l'envers) : élimine le pilote qui la touche |
+| **Hydra** | Offensif | Têtes d'hydre qui attaquent les adversaires |
+| **Chicken Crate**, **Mystery Crate**, **Spring**, **Tornado**, **Earthquake** | Divers | Citées dans la liste Fandom (effets détaillés à recouper ; certaines servent aussi de obstacles sur les circuits) |
+
+> À noter : les power-ups et les **capacités spéciales de pilotes** se
+> recoupent (ex. *Dodgeball Fury* / *Ball Blaster*, *Fireball*, *Tiki Curse*,
+> *Off the Ropes*…) ; le wiki Fandom mélange parfois les deux catégories. Pour
+> Dune Rush, on garde la distinction claire : **items ramassés en course** vs
+> **capacité propre au pilote**.
+
+## 1 ter. Capacités spéciales des pilotes (Fandom)
+
+| Pilote | Capacité | Effet résumé (Fandom) |
+|---|---|---|
+| **Rez** | *Burning Rubber* | Boost de vitesse ~5 s avec traînée de feu qui brûle et réinitialise les adversaires qui la touchent (charge ~15 s) |
+| **Beach Bro** | *Ball Blaster* | Le kart rebondit (utile dans les tunnels/couloirs et virages serrés) |
+| **Leilani** | *Flower Power* | Boost ~5 s avec traînée de fleurs qui ralentit les adversaires |
+| **B'Zorp** | *Telezorp* | Arrête le pilote devant et prend sa place |
+| **Roxie Roller** | *Derby Dash* | Bond / envol |
+| **El Zipo** | *Off the Ropes* | Boost + invincibilité ~10 s |
+| **Disco Jimmy** | *Dance Fever* | Effet détaillé non documenté sur la page Fandom |
+| **McSkelly** | *Ghost Drive* | Conduite fantôme |
+| **Benny** | *Carrot Cannon* | Canon à carottes automatique (attaque à distance) |
+| **Mikka** (BBR2) | *Monster Munch* | Un monstre à trois yeux ralentit les adversaires devant en mordant leur véhicule |
+| **Beat Bot**, **Clutch**, **Cmdr. Nova**, **Mr. Happy**… (BBR2) | Spéciales propres | Pilotes ajoutés dans BBR2 (voir wiki Fandom BBR2) |
+
 ## 2. Ce qui fait un bon power-up de kart
 
 1. **Lisible en un coup d'œil** : icône, couleur et son distincts ; l'effet
@@ -103,3 +159,14 @@ tirage aléatoire reproductible pour les tests, aucune punition inévitable.
 - Tester chaque item en unitaire (touche, immunité, cooldown, rebond) et en
   course (équilibrage) : voir tâche n°35 et n°40.
 - Pas d'items payants, pas de loot boxes : le plaisir avant la monétisation.
+- **Idées Fandom à réinventer plus tard** (backlog V3, tâche n°45) :
+  - *Low Gravity* comme **modificateur de règles personnalisées** (gravité
+    réduite, sauts hauts, collisions élastiques) ;
+  - *Big Tires* / *Spiked Tires* comme modificateurs de conduite (adhérence,
+    franchissement) ;
+  - **fausse boîte à bonus** (visuel inversé) comme piège posé sur la piste ;
+  - *Confusion* (contrôles inversés) comme item d'extension, avec contre-jeu ;
+  - *Remote Control* (prendre le contrôle d'un adversaire) : amusant mais
+    frustrant, à réserver à un mode « chaos » optionnel.
+- **À éviter** : *Death Bat* / carapace bleue / contrôle forcé du leader sans
+  échappatoire — on préfère des effets bornés, esquivables ou conditionnés.

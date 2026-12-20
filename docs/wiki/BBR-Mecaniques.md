@@ -27,9 +27,20 @@ Les éléments entre guillemets sont des termes officiels ou d'usage courant.
 - **Tremplins et rampes** : les circuits comportent des sauts (souvent au-dessus
   de l'eau ou d'un obstacle) qui raccourcissent le trajet ou donnent accès à
   des raccourcis.
-- **Turbo start** : accélérer au bon moment pendant le décompte donne un boost
-  de départ (les guides de la série conseillent d'appuyer sur « Accélérer »
-  quand le feu passe au vert / au bon signal).
+- **Turbo start** :
+  - Dans **BBR1** (Fandom), le « jump start » se déclenche en appuyant sur le
+    bouton **power-up** juste avant que le décompte n'affiche « GO ! » (après
+    l'apparition des trois points) : le kart part avec une avance. Trop tôt,
+    cela ne fonctionne pas.
+  - Dans notre prototype PixiJS et la cible Godot, le turbo start est lié à la
+    **touche d'accélération** (fenêtre 0,25 s avant GO, sinon calage 0,5 s) :
+    c'est une adaptation originale, plus proche des mécaniques de départ turbo
+    classiques.
+- **Astuces « Pro Tips » du jeu** (Fandom) : freiner en tournant déclenche le
+  power slide ; maintenir le dérapage donne un boost à la relâche ; le boost
+  accélère surtout au sol (inutile en l'air) ; les capacités spéciales des
+  pilotes se chargent (cercle à gauche de l'écran) ; les manettes Bluetooth/USB
+  sont prises en charge.
 - **Auto-accélération** optionnelle : pratique sur mobile et pour les nouveaux
   joueurs ; le joueur gère alors surtout la direction, le drift et les items.
 - **Destructibilité** : dans l'esprit de *Beach Buggy Blitz*, certains décors
@@ -49,9 +60,23 @@ Les éléments entre guillemets sont des termes officiels ou d'usage courant.
 - **Collection et amélioration** (surtout BBR2) : on débloque des power-ups,
   on les améliore avec des ressources, et on compose un **deck personnalisé**
   pour personnaliser sa stratégie.
-- **Boîtes à power-up** : réparties sur la piste, souvent en lignes ou
-  groupes, avec apparition aléatoire d'un item adapté à la position du
-  joueur (les derniers reçoivent plus d'items offensifs / de rattrapage).
+- **Boîtes à power-up** :
+  - Dans **BBR1** (Fandom), ce sont des **sphères rose lumineuses** avec un
+    **point d'interrogation jaune** (« power-up spheres ») : rouler dedans
+    place un item dans l'emplacement de droite. Les 27 power-ups listés sont
+    débloqués au départ pour 8 d'entre eux, les autres s'achètent avec des
+    **gemmes** (monnaie premium sur mobile/PC).
+  - Dans **BBR2**, les guides décrivent **2 emplacements** et un **deck
+    personnalisable** ; les items s'améliorent et se débloquent au fil de la
+    progression.
+  - Le tirage peut être interrompu en appuyant sur le bouton power-up pendant
+    la roulette (astuce Fandom) ; les derniers reçoivent plus d'items de
+    rattrapage.
+- **Impact d'un item sur un kart** (Fandom) : le pilote est éjecté du
+  véhicule, la voiture est projetée dans une autre direction, un texte en bas
+  de l'écran indique l'auteur et l'arme (`Pilote = Power-up`), puis le kart
+  réapparaît après quelques secondes avec une **invulnérabilité clignotante
+  d'environ 5 s**.
 
 ## 4. Circuits, raccourcis et dangers
 
@@ -71,6 +96,15 @@ Les éléments entre guillemets sont des termes officiels ou d'usage courant.
 
 Selon les opus :
 
+- **Carrière (BBR1, Fandom)** : mode solo principal, environ **135 niveaux**
+  et **10 boss** répartis en **séries** nommées (*Easy Street*, *Coconut Cup*,
+  *Sunshine Sprint*, *Chowder Bowl*, *Tropical Twist*, *Pineapple Punch*,
+  *Tidal Rush*, *Typhoon Trophy*, *Danger Derby*, *Scorching Speedways*…).
+  Les séries sont associées à des **classes de moteur** (100HP → 250HP →
+  500HP → 1000HP) : il faut améliorer sa voiture pour passer à la suite.
+  Vaincre un boss débloque son pilote.
+- **Championnat (BBR1)** : liste de voitures et de classes de moteur, à
+  parcourir en commençant par les 100HP.
 - **Aventure / Carrière** : carte interactive, événements, étoiles, boutique
   et déverrouillages (*Island Adventure*).
 - **Championnats** : suites de courses avec classement et trophées.
