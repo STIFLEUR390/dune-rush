@@ -30,6 +30,9 @@ power-ups.
   publié sur le **wiki GitHub** : https://github.com/STIFLEUR390/dune-rush/wiki
 - **Backlog** : tâches Kaneo **n°24 à n°47** ; roadmap
   [`docs/wiki/Feuille-de-route-Desktop-Mobile.md`](docs/wiki/Feuille-de-route-Desktop-Mobile.md).
+- **Contribuer** : guide complet d'installation (Godot 4.8, templates d'export,
+  outils optionnels), de lancement local, de tests et de contribution dans
+  [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 ---
 

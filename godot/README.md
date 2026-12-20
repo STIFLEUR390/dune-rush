@@ -47,6 +47,10 @@ godot --headless --path godot --export-release "Windows Desktop" godot/build/win
 - Classes 50/100/150/200 cc, difficultés facile/normal/difficile.
 - Sauvegarde locale `user://dunerush_save.json` (aucune donnée envoyée sur le réseau).
 
+## Contribuer
+
+Guide complet (installation de Godot 4.8 et des templates d'export, lancement local, tests, exports, workflow de contribution et règles du projet) : [`../CONTRIBUTING.md`](../CONTRIBUTING.md).
+
 ## Documentation
 
 - `../docs/adr-godot.md` — décision Godot desktop + mobile.
