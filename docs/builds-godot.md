@@ -22,8 +22,8 @@ Tous excluent `tests/*,docs/*,build/*`. Aucun preset `Web` ; le job CI `export-w
 ```bash
 mkdir -p godot/build/linux godot/build/windows
 godot --headless --path godot --import
-godot --headless --path godot --export-release "Linux" godot/build/linux/dune-rush.x86_64
-godot --headless --path godot --export-release "Windows Desktop" godot/build/windows/dune-rush.exe
+godot --headless --path godot --export-release "Linux"
+godot --headless --path godot --export-release "Windows Desktop"
 ./godot/build/linux/dune-rush.x86_64 --headless --quit-after 10
 ```
 
@@ -44,7 +44,7 @@ Déclencheurs : push sur `main` modifiant `godot/**` ou le workflow, pull reques
    - Windows Desktop → artefact `dune-rush-windows`
    - macOS (runner `macos-latest`) → artefact `dune-rush-macos`
 3. **export-android** (ubuntu, après `test`) : JDK 17 + Android SDK, `--export-debug "Android"` → artefact `dune-rush-android`.
-4. **export-ios** (macos-latest, après `test`, uniquement si `secrets.IOS_TEAM_ID` défini) : `--export-release "iOS"` → artefact `dune-rush-ios`.
+4. **export-ios** (macos-latest, après `test`) : `--export-release "iOS"` → artefact `dune-rush-ios` si `secrets.IOS_TEAM_ID` est défini (sinon export ignoré proprement).
 5. **export-web-forbidden** : vérifie l'absence de preset Web.
 
 Point d'attention : la CI n'a pas été exécutée depuis cette machine (pas de push déclenché au moment de la rédaction). Les étapes locales Linux/Windows sont validées ; Android/iOS restent à confirmer au premier run CI.

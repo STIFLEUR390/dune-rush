@@ -34,7 +34,7 @@ Ce fichier complète `~/.config/opencode/AGENTS.md` (global).
   `godot --headless --path godot --import`,
   `godot --headless --path godot --script res://tests/test_runner.gd`
   (1201 assertions), `... res://tests/test_scene.gd` (42 assertions),
-  `godot --path godot`, exports `godot --headless --path godot --export-release "Linux" godot/build/linux/dune-rush.x86_64` (idem Windows Desktop). Piège :
+  `godot --path godot`, exports `godot --headless --path godot --export-release "Linux"` (idem Windows Desktop). Piège :
   `:=` depuis une expression Variant déclenche une erreur de parsing → typer
   explicitement (`var x: float = ...`).
 - **Remote** : `origin` = `https://github.com/STIFLEUR390/dune-rush` (public).

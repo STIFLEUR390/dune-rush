@@ -99,8 +99,8 @@ Les deux suites doivent finir avec `0 failed` et un code de sortie 0. Lancez-les
 
 ```bash
 mkdir -p godot/build/linux godot/build/windows
-godot --headless --path godot --export-release "Linux" godot/build/linux/dune-rush.x86_64
-godot --headless --path godot --export-release "Windows Desktop" godot/build/windows/dune-rush.exe
+godot --headless --path godot --export-release "Linux"
+godot --headless --path godot --export-release "Windows Desktop"
 ```
 
 Les sorties vont dans `godot/build/` (ignoré par Git). Presets disponibles : `Linux`, `Windows Desktop`, `macOS`, `Android`, `iOS`. Détails Android/iOS et CI : [`docs/builds-godot.md`](docs/builds-godot.md). **Aucun preset Web** ne doit être ajouté.

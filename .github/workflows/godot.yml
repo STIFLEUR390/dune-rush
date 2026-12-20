@@ -14,7 +14,7 @@ on:
 
 env:
   GODOT_VERSION: "4.8-stable"
-  GODOT_BIN: "$HOME/.local/bin/godot"
+  GODOT_TEMPLATES_VERSION: "4.8.stable"
 
 jobs:
   test:
@@ -29,9 +29,9 @@ jobs:
           mv "$HOME/.local/bin/Godot_v${GODOT_VERSION}_linux.x86_64" "$HOME/.local/bin/godot"
           chmod +x "$HOME/.local/bin/godot"
           curl -fsSL -o /tmp/templates.tpz "https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}/Godot_v${GODOT_VERSION}_export_templates.tpz"
-          mkdir -p "$HOME/.local/share/godot/export_templates/${GODOT_VERSION}"
+          mkdir -p "$HOME/.local/share/godot/export_templates/${GODOT_TEMPLATES_VERSION}"
           unzip -q -o /tmp/templates.tpz -d /tmp/godot_templates
-          cp -r /tmp/godot_templates/templates/* "$HOME/.local/share/godot/export_templates/${GODOT_VERSION}/"
+          cp -r /tmp/godot_templates/templates/* "$HOME/.local/share/godot/export_templates/${GODOT_TEMPLATES_VERSION}/"
           godot --version
       - name: Import et tests headless (logique + scène)
         run: |
@@ -65,26 +65,33 @@ jobs:
         run: |
           mkdir -p "$HOME/.local/bin"
           if [ "$RUNNER_OS" = "macOS" ]; then
-            curl -fsSL -o /tmp/godot.zip "https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}/Godot_v${GODOT_VERSION}_macos.universal.zip"
+            if [ "$(uname -m)" = "arm64" ]; then
+              GODOT_ASSET="Godot_v${GODOT_VERSION}_macos.arm64.zip"
+            else
+              GODOT_ASSET="Godot_v${GODOT_VERSION}_macos.x86_64.zip"
+            fi
+            curl -fsSL -o /tmp/godot.zip "https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}/${GODOT_ASSET}"
             unzip -q -o /tmp/godot.zip -d "$HOME/.local/bin"
             ln -sf "$HOME/.local/bin/Godot.app/Contents/MacOS/Godot" "$HOME/.local/bin/godot"
+            TEMPLATES_DIR="$HOME/Library/Application Support/Godot/export_templates/${GODOT_TEMPLATES_VERSION}"
           else
             curl -fsSL -o /tmp/godot.zip "https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}/Godot_v${GODOT_VERSION}_linux.x86_64.zip"
             unzip -q -o /tmp/godot.zip -d "$HOME/.local/bin"
             mv "$HOME/.local/bin/Godot_v${GODOT_VERSION}_linux.x86_64" "$HOME/.local/bin/godot"
+            TEMPLATES_DIR="$HOME/.local/share/godot/export_templates/${GODOT_TEMPLATES_VERSION}"
           fi
           chmod +x "$HOME/.local/bin/godot"
           curl -fsSL -o /tmp/templates.tpz "https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}/Godot_v${GODOT_VERSION}_export_templates.tpz"
-          mkdir -p "$HOME/.local/share/godot/export_templates/${GODOT_VERSION}"
+          mkdir -p "$TEMPLATES_DIR"
           unzip -q -o /tmp/templates.tpz -d /tmp/godot_templates
-          cp -r /tmp/godot_templates/templates/* "$HOME/.local/share/godot/export_templates/${GODOT_VERSION}/"
+          cp -r /tmp/godot_templates/templates/* "$TEMPLATES_DIR/"
           "$HOME/.local/bin/godot" --version
       - name: Export release
         shell: bash
         run: |
-          mkdir -p "$(dirname "${{ matrix.path }}")"
+          mkdir -p "$GITHUB_WORKSPACE/$(dirname "${{ matrix.path }}")"
           "$HOME/.local/bin/godot" --headless --path godot --import
-          "$HOME/.local/bin/godot" --headless --path godot --export-release "${{ matrix.preset }}" "${{ matrix.path }}"
+          "$HOME/.local/bin/godot" --headless --path godot --export-release "${{ matrix.preset }}" "$GITHUB_WORKSPACE/${{ matrix.path }}"
       - uses: actions/upload-artifact@v4
         with:
           name: ${{ matrix.artifact }}
@@ -108,15 +115,21 @@ jobs:
           mv "$HOME/.local/bin/Godot_v${GODOT_VERSION}_linux.x86_64" "$HOME/.local/bin/godot"
           chmod +x "$HOME/.local/bin/godot"
           curl -fsSL -o /tmp/templates.tpz "https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}/Godot_v${GODOT_VERSION}_export_templates.tpz"
-          mkdir -p "$HOME/.local/share/godot/export_templates/${GODOT_VERSION}"
+          mkdir -p "$HOME/.local/share/godot/export_templates/${GODOT_TEMPLATES_VERSION}"
           unzip -q -o /tmp/templates.tpz -d /tmp/godot_templates
-          cp -r /tmp/godot_templates/templates/* "$HOME/.local/share/godot/export_templates/${GODOT_VERSION}/"
+          cp -r /tmp/godot_templates/templates/* "$HOME/.local/share/godot/export_templates/${GODOT_TEMPLATES_VERSION}/"
       - name: Export APK debug
         run: |
-          mkdir -p godot/build/android
+          mkdir -p "$GITHUB_WORKSPACE/godot/build/android" "$HOME/.android"
           export ANDROID_HOME="${ANDROID_SDK_ROOT:-$ANDROID_HOME}"
+          if [ ! -f "$HOME/.android/debug.keystore" ]; then
+            keytool -keyalg RSA -genkeypair -alias androiddebugkey -keypass android -keystore "$HOME/.android/debug.keystore" -storepass android -dname "CN=Android Debug,O=Android,C=US" -validity 9999 -deststoretype pkcs12
+          fi
+          export GODOT_ANDROID_KEYSTORE_DEBUG_PATH="$HOME/.android/debug.keystore"
+          export GODOT_ANDROID_KEYSTORE_DEBUG_USER="androiddebugkey"
+          export GODOT_ANDROID_KEYSTORE_DEBUG_PASSWORD="android"
           "$HOME/.local/bin/godot" --headless --path godot --import
-          "$HOME/.local/bin/godot" --headless --path godot --export-debug "Android" godot/build/android/dune-rush.apk
+          "$HOME/.local/bin/godot" --headless --path godot --export-debug "Android" "$GITHUB_WORKSPACE/godot/build/android/dune-rush.apk"
       - uses: actions/upload-artifact@v4
         with:
           name: dune-rush-android
@@ -124,29 +137,40 @@ jobs:
 
   export-ios:
     needs: test
-    if: ${{ secrets.IOS_TEAM_ID != '' }}
     runs-on: macos-latest
     steps:
       - uses: actions/checkout@v4
       - name: Installer Godot 4.8 et les templates
+        shell: bash
         run: |
           mkdir -p "$HOME/.local/bin"
-          curl -fsSL -o /tmp/godot.zip "https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}/Godot_v${GODOT_VERSION}_macos.universal.zip"
+          if [ "$(uname -m)" = "arm64" ]; then
+            GODOT_ASSET="Godot_v${GODOT_VERSION}_macos.arm64.zip"
+          else
+            GODOT_ASSET="Godot_v${GODOT_VERSION}_macos.x86_64.zip"
+          fi
+          curl -fsSL -o /tmp/godot.zip "https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}/${GODOT_ASSET}"
           unzip -q -o /tmp/godot.zip -d "$HOME/.local/bin"
           ln -sf "$HOME/.local/bin/Godot.app/Contents/MacOS/Godot" "$HOME/.local/bin/godot"
           chmod +x "$HOME/.local/bin/godot"
           curl -fsSL -o /tmp/templates.tpz "https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}/Godot_v${GODOT_VERSION}_export_templates.tpz"
-          mkdir -p "$HOME/.local/share/godot/export_templates/${GODOT_VERSION}"
+          TEMPLATES_DIR="$HOME/Library/Application Support/Godot/export_templates/${GODOT_TEMPLATES_VERSION}"
+          mkdir -p "$TEMPLATES_DIR"
           unzip -q -o /tmp/templates.tpz -d /tmp/godot_templates
-          cp -r /tmp/godot_templates/templates/* "$HOME/.local/share/godot/export_templates/${GODOT_VERSION}/"
+          cp -r /tmp/godot_templates/templates/* "$TEMPLATES_DIR/"
       - name: Export iOS (signature requise)
         env:
           IOS_TEAM_ID: ${{ secrets.IOS_TEAM_ID }}
         run: |
-          mkdir -p godot/build/ios
+          if [ -z "$IOS_TEAM_ID" ]; then
+            echo "Secret IOS_TEAM_ID absent : export iOS ignoré."
+            exit 0
+          fi
+          mkdir -p "$GITHUB_WORKSPACE/godot/build/ios"
           "$HOME/.local/bin/godot" --headless --path godot --import
-          "$HOME/.local/bin/godot" --headless --path godot --export-release "iOS" godot/build/ios/dune-rush.ipa
+          "$HOME/.local/bin/godot" --headless --path godot --export-release "iOS" "$GITHUB_WORKSPACE/godot/build/ios/dune-rush.ipa"
       - uses: actions/upload-artifact@v4
+        if: ${{ hashFiles('godot/build/ios/dune-rush.ipa') != '' }}
         with:
           name: dune-rush-ios
           path: godot/build/ios/dune-rush.ipa
