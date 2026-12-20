@@ -13,9 +13,10 @@ Ce fichier complète `~/.config/opencode/AGENTS.md` (global).
   **sans version web comme produit et sans mode en ligne/réseau**. Le prototype
   PixiJS web ci-dessous est conservé comme référence (`web-prototype`). Voir
   `docs/wiki/Feuille-de-route-Desktop-Mobile.md` et les tâches Kaneo n°24–47.
-- **Wiki de design** : `docs/wiki/` (accueil `docs/wiki/Home.md`) — Beach Buggy
-  Racing, mécaniques Mario Kart, inspirations et feuille de route. Prochaine
-  action produit : tâche Kaneo n°24 (ADR Godot).
+- **Wiki de design** : `docs/wiki/` (accueil `docs/wiki/Home.md`), publié aussi
+  sur le **wiki GitHub** https://github.com/STIFLEUR390/dune-rush/wiki — Beach
+  Buggy Racing, mécaniques Mario Kart, inspirations, comportement hors-piste et
+  feuille de route. Prochaine action produit : tâche Kaneo n°24 (ADR Godot).
 - **Prototype web (2026-12-19)** : vertical slice jouable et déployé sur
   GitHub Pages. GDD, recherche, ADR, architecture, QA et backlog V2 dans
   `docs/`. Course 3 tours, 4 IA, drift/mini-turbo, turbo start, 3 power-ups,

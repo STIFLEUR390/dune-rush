@@ -14,7 +14,8 @@ power-ups.
   (vertical slice web, 25 tests, déployé) reste la **référence de game feel** et
   un tag d'archive (`web-prototype`).
 - **Wiki de design** : [`docs/wiki/Home.md`](docs/wiki/Home.md) — Beach Buggy
-  Racing, mécaniques Mario Kart, inspirations et feuille de route.
+  Racing, mécaniques Mario Kart, inspirations et feuille de route. Également
+  publié sur le **wiki GitHub** : https://github.com/STIFLEUR390/dune-rush/wiki
 - **Backlog actif** : tâches Kaneo **n°24 à n°47** (migration Godot, portage,
   contenu, modes hors-ligne, builds desktop/mobile, QA, release). Roadmap :
   [`docs/wiki/Feuille-de-route-Desktop-Mobile.md`](docs/wiki/Feuille-de-route-Desktop-Mobile.md).
