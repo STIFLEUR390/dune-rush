@@ -117,8 +117,11 @@ references/                  # key art, concept buggy, maquette gameplay, icône
   5. Confirmation utilisateur obligatoire avant : suppression, archivage,
      déploiement (tâche n°22) ou relation destructive.
 - **Backlog prototype web (tâches n°1–23) : toutes `done`** (vertical slice
-  PixiJS déployé). Le nouveau backlog **Godot desktop + mobile** correspond aux
-  tâches **n°24 à n°47**, toutes en `to-do` :
+  PixiJS déployé). Le backlog **Godot desktop + mobile** correspond aux tâches
+  **n°24 à n°47** : **20 `done`** (24–36, 41–47) et **4 `in-review`** (37 perf
+  desktop/mobile à mesurer, 38 CI/APK à confirmer, 39 remapping/validation
+  appareil, 40 QA manuelle matériel) — commentaires et preuves dans Kaneo.
+  Détail des tâches :
 
 | # | Titre | Priorité |
 |---|---|---|
