@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0b2340" />
+      <stop offset="100%" stop-color="#0a1a32" />
+    </linearGradient>
+    <linearGradient id="oceanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0f7f86" />
+      <stop offset="100%" stop-color="#0c646a" />
+    </linearGradient>
+    <linearGradient id="sunGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffd34d" />
+      <stop offset="100%" stop-color="#f2a92e" />
+    </linearGradient>
+    <linearGradient id="duneGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7e8c8" />
+      <stop offset="100%" stop-color="#e6c289" />
+    </linearGradient>
+    <linearGradient id="buggyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f26b2e" />
+      <stop offset="100%" stop-color="#c94a15" />
+    </linearGradient>
+    <linearGradient id="wheelGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1a1a2e" />
+      <stop offset="100%" stop-color="#000000" />
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f7f86" />
+      <stop offset="100%" stop-color="#4dd0e1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Fond -->
+  <rect x="0" y="0" width="512" height="512" fill="url(#bgGrad)" rx="56" ry="56" />
+
+  <!-- Anneau extérieur -->
+  <circle cx="256" cy="256" r="220" fill="none" stroke="#ffd34d" stroke-width="6" opacity="0.6" />
+  <circle cx="256" cy="256" r="212" fill="#0b2340" />
+
+  <!-- Soleil -->
+  <circle cx="256" cy="180" r="100" fill="url(#sunGrad)" opacity="0.9" />
+  <circle cx="256" cy="180" r="85" fill="#ffd34d" />
+  <circle cx="256" cy="180" r="70" fill="#ffe680" opacity="0.5" />
+
+  <!-- Vague -->
+  <path d="M 40,340 C 80,310 120,290 180,310 C 240,330 300,290 360,310 C 420,330 460,320 480,330 L 480,472 C 480,484 468,496 456,496 L 56,496 C 44,496 32,484 32,472 L 40,472 L 40,340 Z" fill="url(#oceanGrad)" opacity="0.85" />
+  <path d="M 40,350 C 90,320 140,330 190,340 C 250,350 310,320 370,340 C 430,355 470,350 480,360 L 480,480 L 40,480 L 40,350 Z" fill="url(#waveGrad)" opacity="0.9" />
+  <path d="M 320,310 C 340,290 370,295 390,315 C 405,330 400,350 385,355 C 370,360 355,350 355,335 C 355,325 365,315 380,315" fill="none" stroke="#4dd0e1" stroke-width="4" opacity="0.6" />
+
+  <!-- Dune -->
+  <path d="M 60,440 C 120,380 200,360 280,380 C 360,400 440,380 460,440 L 460,496 L 60,496 Z" fill="url(#duneGrad)" />
+  <path d="M 100,440 C 160,400 240,390 320,405 C 380,415 420,420 440,440 L 440,496 L 100,496 Z" fill="#e6c289" opacity="0.4" />
+
+  <!-- Ombre du buggy -->
+  <ellipse cx="270" cy="410" rx="90" ry="14" fill="#000" opacity="0.25" />
+
+  <!-- Roue arrière -->
+  <circle cx="185" cy="370" r="42" fill="url(#wheelGrad)" />
+  <circle cx="185" cy="370" r="38" fill="#111" />
+  <circle cx="185" cy="370" r="24" fill="#333" />
+  <circle cx="185" cy="370" r="12" fill="#ffd34d" />
+  <line x1="185" y1="342" x2="185" y2="398" stroke="#ffd34d" stroke-width="4" opacity="0.4" />
+  <line x1="157" y1="370" x2="213" y2="370" stroke="#ffd34d" stroke-width="4" opacity="0.4" />
+
+  <!-- Roue avant -->
+  <circle cx="355" cy="370" r="42" fill="url(#wheelGrad)" />
+  <circle cx="355" cy="370" r="38" fill="#111" />
+  <circle cx="355" cy="370" r="24" fill="#333" />
+  <circle cx="355" cy="370" r="12" fill="#ffd34d" />
+  <line x1="355" y1="342" x2="355" y2="398" stroke="#ffd34d" stroke-width="4" opacity="0.4" />
+  <line x1="327" y1="370" x2="383" y2="370" stroke="#ffd34d" stroke-width="4" opacity="0.4" />
+
+  <!-- Châssis / carrosserie -->
+  <path d="M 160,340 L 155,310 C 155,290 170,280 190,280 L 340,280 C 360,280 375,290 375,310 L 370,340 Z" fill="url(#buggyGrad)" />
+
+  <!-- Habitacle -->
+  <path d="M 220,280 L 230,240 C 235,225 250,215 270,215 L 310,215 C 330,215 345,225 350,240 L 360,280 Z" fill="#f26b2e" />
+
+  <!-- Pare-brise -->
+  <path d="M 240,275 L 248,245 C 252,232 265,225 280,225 L 310,225 C 325,225 338,232 342,245 L 350,275 Z" fill="#4dd0e1" opacity="0.6" />
+  <path d="M 255,270 L 260,250 L 330,250 L 335,270 Z" fill="#ffffff" opacity="0.2" />
+
+  <!-- Arceau -->
+  <path d="M 200,280 L 220,240 M 320,280 L 340,240 M 220,240 L 340,240" fill="none" stroke="#1a1a2e" stroke-width="8" stroke-linecap="round" />
+  <line x1="280" y1="215" x2="280" y2="240" stroke="#1a1a2e" stroke-width="6" stroke-linecap="round" />
+  <line x1="225" y1="238" x2="335" y2="238" stroke="#333333" stroke-width="4" />
+
+  <!-- Ailes / détails -->
+  <path d="M 340,340 L 375,340 L 380,330 L 345,325 Z" fill="#c94a15" />
+  <path d="M 155,340 L 190,340 L 185,330 L 160,325 Z" fill="#c94a15" />
+
+  <!-- Échappement -->
+  <rect x="145" y="315" width="20" height="12" rx="3" ry="3" fill="#1a1a2e" />
+  <circle cx="150" cy="321" r="4" fill="#555555" />
+
+  <!-- Lignes de vitesse -->
+  <path d="M 110,330 L 150,330" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.5" />
+  <path d="M 100,355 L 145,355" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.4" />
+  <path d="M 115,380 L 150,380" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.5" />
+
+  <!-- Étoile -->
+  <polygon points="280,120 285,140 305,145 285,150 280,170 275,150 255,145 275,140" fill="#ffffff" opacity="0.8" />
+</svg>

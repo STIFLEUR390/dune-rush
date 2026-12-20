@@ -17,7 +17,7 @@ Sources d'inspiration documentées : `docs/wiki/Beach-Buggy-Racing.md`, `BBR-Mec
 | Modèles 3D `buggy`, `palm_low`, `ramp`, `coin_low`, `item_box`, `boost_pad`, `checkpoint_arch`, `barrel` (copies dans `godot/assets/models/`) | générés par scripts Sculta internes | propriété du projet | `assets/models/sculta/*.sculta`, `scripts/build-assets.sh` |
 | Rendu studio `assets/models/previews/*.png` | Sculta | propriété du projet | pipeline `scripts/build-assets.sh` |
 | Audio (musiques, moteur, ~28 SFX) | synthèse procédurale dans `godot/src/AudioManager.gd` | propriété du projet | aucun fichier audio externe dans le dépôt |
-| Icône `godot/icon.svg` | SVG original créé pour Dune Rush | propriété du projet | fichier |
+| Logo/icône `assets/branding/logo.svg`, PNG `assets/branding/icon-*.png`, `godot/icon.svg` | SVG original généré via le MCP FreeLLMAPI (modèle texte `agnes-3.0-flash`, 20/12/2026), rasterisé avec ImageMagick 7 | propriété du projet | `assets/branding/`, `godot/icon.svg` |
 | Polices | police par défaut de Godot (Open Sans, SIL OFL 1.1, embarquée dans le moteur) | OFL 1.1 | aucune police externe ajoutée |
 | Images de référence `references/*.png` | générées via Replicate `flux-schnell` (voir `docs/recherche-et-assets.md`) | usage interne/référence, non embarquées dans le jeu | historique docs |
 | Moteur Godot 4.8 | Godot Engine | MIT | `godot --version` |

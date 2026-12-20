@@ -64,4 +64,4 @@ Guide complet (installation de Godot 4.8 et des templates d'export, lancement lo
 
 ## Crédits
 
-Dune Rush est un projet original : aucun asset, nom, personnage, circuit, item ou code de Beach Buggy Racing, Mario Kart ou d'un autre jeu n'est utilisé. Moteur Godot Engine 4.8 (MIT). Modèles 3D générés avec Sculta. Audio synthétisé par le jeu. Police par défaut de Godot (Open Sans, OFL 1.1).
+Dune Rush est un projet original : aucun asset, nom, personnage, circuit, item ou code de Beach Buggy Racing, Mario Kart ou d'un autre jeu n'est utilisé. Moteur Godot Engine 4.8 (MIT). Modèles 3D générés avec Sculta. Audio synthétisé par le jeu. Police par défaut de Godot (Open Sans, OFL 1.1). Logo/icône : SVG généré via FreeLLMAPI et exporté en PNG avec ImageMagick (`assets/branding/`).

@@ -1,5 +1,7 @@
 # Dune Rush
 
+<img src="assets/branding/icon-256.png" alt="Icône Dune Rush" width="128" align="right">
+
 Jeu de course kart arcade original (style *Beach Buggy Racing*, inspirations
 Mario Kart) : drift avec mini-turbo, tremplin, pièces « coquillage d'or » et
 power-ups.
