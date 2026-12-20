@@ -5,7 +5,7 @@ Date : 20/12/2026. **Aucune publication n'est effectuée** : ce dossier prépare
 ## 1. État du produit
 
 - Version Godot : 4.8-stable, projet `godot/`, scène `res://scenes/Main.tscn`.
-- Builds vérifiés localement : Linux (`dune-rush.x86_64`, 72,6 Mo) et Windows (`dune-rush.exe`, 100 Mo). macOS/Android/iOS : presets et CI prêts, builds à confirmer sur runners/outils dédiés.
+- Builds vérifiés localement : Linux (`dune-rush.x86_64`, 72,6 Mo) et Windows (`dune-rush.exe`, 100 Mo). CI GitHub Actions verte (run `50600286253`) : artefacts Linux, Windows, macOS et APK Android debug produits ; iOS en attente des secrets de signature Apple.
 - Mode de jeu : 100 % hors-ligne, solo + écran partagé 2 joueurs. Aucun réseau, aucune collecte.
 - Modèle économique : **aucune option payante** (voir `docs/legal/zero-paid-checklist.md`).
 - Crédits intégrés à l'écran Crédits du jeu et dans `godot/README.md`.

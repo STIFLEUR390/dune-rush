@@ -47,4 +47,4 @@ Déclencheurs : push sur `main` modifiant `godot/**` ou le workflow, pull reques
 4. **export-ios** (macos-latest, après `test`) : `--export-release "iOS"` → artefact `dune-rush-ios` si `secrets.IOS_TEAM_ID` est défini (sinon export ignoré proprement).
 5. **export-web-forbidden** : vérifie l'absence de preset Web.
 
-Point d'attention : la CI n'a pas été exécutée depuis cette machine (pas de push déclenché au moment de la rédaction). Les étapes locales Linux/Windows sont validées ; Android/iOS restent à confirmer au premier run CI.
+Vérification CI du 20/12/2026 (run GitHub Actions `50600286253`, commit `fcbcd52`) : **tous les jobs sont verts** — `test`, `export-desktop` Linux/Windows/macOS, `export-android` (APK debug produit avec le SDK Android préinstallé du runner, keystore debug généré), `export-ios` (export ignoré proprement faute de secret `IOS_TEAM_ID`) et `export-web-forbidden`. Le job iOS nécessite encore un compte développeur Apple et les secrets de signature pour produire un IPA ; l'APK CI n'a pas encore été testé sur appareil réel.
