@@ -123,35 +123,36 @@ references/                  # key art, concept buggy, maquette gameplay, icône
   appareil, 40 QA manuelle matériel) — commentaires et preuves dans Kaneo.
   Détail des tâches :
 
-| # | Titre | Priorité |
-|---|---|---|
-| 24 | ADR : basculer sur Godot 4 pour desktop + mobile (sans web ni réseau) | high |
-| 25 | Installer Godot 4.x, templates d'export et squelette du projet | high |
-| 26 | Pipeline d'assets Godot : import GLB Sculta, préfabs et matériaux | high |
-| 27 | Porter le circuit « Plage des Surfers » : spline, checkpoints, tours, classement | high |
-| 28 | Porter la physique arcade kart et les contrôles (drift, turbo start, rampe, boosts, collisions) | high |
-| 29 | Porter l'IA des 4 adversaires, les items et les pièces/boîtes | high |
-| 30 | Caméra poursuite 3D, particules et effets Godot | medium |
-| 31 | UI/HUD et menus Godot (Control) pour desktop et tactile | high |
-| 32 | Audio Godot : bus, musique, moteur et SFX | medium |
-| 33 | Sauvegarde et progression Godot (user://, records, pièces, options) | medium |
-| 34 | Contenu : 4 circuits supplémentaires, coupe Grand Prix et classes cc | high |
-| 35 | Contenu : power-ups élargis et spéciales de pilotes (inspiration BBR/Mario Kart) | high |
-| 36 | Modes hors-ligne : Aventure/Carrière, Contre-la-montre + ghost local, Drift Attack, écran partagé local 2 joueurs | medium |
-| 37 | Optimisation et qualité visuelle Godot (desktop 60 fps, mobile 30+ fps) | high |
-| 38 | Builds CI desktop (Linux/Windows/macOS) et mobile (Android/iOS) | high |
-| 39 | Conformité mobile, accessibilité et options (safe areas, manettes, remapping, haptique) | high |
-| 40 | Tests automatisés Godot et QA desktop/mobile | medium |
-| 41 | Documentation développeur Godot, wiki et crédits | medium |
-| 42 | Revue propriété intellectuelle : inspiration mécaniques uniquement | high |
-| 43 | Archiver le prototype PixiJS web et extraire le bilan | low |
-| 44 | Préparation release : packaging, fiches magasins/itch.io, confidentialité (après validation) | low |
-| 45 | Backlog V3 : extensions hors-ligne gratuites (contenus additionnels, Battle locale, défis locaux) | low |
-| 46 | Comportement hors-piste et récupération : ralentissement, chrono, replacement, vitesse réduite, mauvais sens | high |
-| 47 | Garantir l'absence totale d'options payantes (aucun achat intégré, pub, abonnement ni monnaie premium) | high |
+| # | ID tâche Kaneo | Titre | Priorité | Statut |
+|---|---|---|---|---|
+| 24 | `ikqsihwpnooae5iwj454ml27` | ADR : basculer sur Godot 4 pour desktop + mobile (sans web ni réseau) | high | done |
+| 25 | `kd65vhjqmc8wl6flc606qncm` | Installer Godot 4.x, templates d'export et squelette du projet | high | done |
+| 26 | `ap7s1bbporexenvzd4l0jy0s` | Pipeline d'assets Godot : import GLB Sculta, préfabs et matériaux | high | done |
+| 27 | `x01md66pt1qjtsijfkohadjm` | Porter le circuit « Plage des Surfers » : spline, checkpoints, tours, classement | high | done |
+| 28 | `ltxdeq6of08arzgftcyhpvk8` | Porter la physique arcade kart et les contrôles (drift, turbo start, rampe, boosts, collisions) | high | done |
+| 29 | `of1ez1ls1jiyyfigduvwlowa` | Porter l'IA des 4 adversaires, les items et les pièces/boîtes | high | done |
+| 30 | `s40jukfremo2trmxoa5zt4m3` | Caméra poursuite 3D, particules et effets Godot | medium | done |
+| 31 | `khr7rnzlw9zcob3u73hn5849` | UI/HUD et menus Godot (Control) pour desktop et tactile | high | done |
+| 32 | `nnz91obvp2ehuq3sv3ev9hqf` | Audio Godot : bus, musique, moteur et SFX | medium | done |
+| 33 | `wi1z9pq68knfdparvnz62rr1` | Sauvegarde et progression Godot (user://, records, pièces, options) | medium | done |
+| 34 | `isv6t5kzt5wua98lq3465g35` | Contenu : 4 circuits supplémentaires, coupe Grand Prix et classes cc | high | done |
+| 35 | `k86gzxzbso1p0e7z2ka5t6ij` | Contenu : power-ups élargis et spéciales de pilotes (inspiration BBR/Mario Kart) | high | done |
+| 36 | `dxtq0bxunhsybn16c0ig7xu3` | Modes hors-ligne : Aventure/Carrière, Contre-la-montre + ghost local, Drift Attack, écran partagé local 2 joueurs | medium | done |
+| 37 | `azkrfl8yhaqg6kv3yvyypqy0` | Optimisation et qualité visuelle Godot (desktop 60 fps, mobile 30+ fps) | high | in-review |
+| 38 | `rnff4eievyl17f1liiq0y1bq` | Builds CI desktop (Linux/Windows/macOS) et mobile (Android/iOS) | high | in-review |
+| 39 | `xb2b02cfukf7gxs1s1c4kcg1` | Conformité mobile, accessibilité et options (safe areas, manettes, remapping, haptique) | high | in-review |
+| 40 | `sz000mmcpurdypti4yctuqdn` | Tests automatisés Godot et QA desktop/mobile | medium | in-review |
+| 41 | `za7q91zbfpl2ad49rtc6bflv` | Documentation développeur Godot, wiki et crédits | medium | done |
+| 42 | `vtzcsavon8mnpoudcg0mlxp4` | Revue propriété intellectuelle : inspiration mécaniques uniquement | high | done |
+| 43 | `p86km26hna847m1p42sgoeyj` | Archiver le prototype PixiJS web et extraire le bilan | low | done |
+| 44 | `ytuqmz43znhu96b115mti2v7` | Préparation release : packaging, fiches magasins/itch.io, confidentialité (après validation) | low | done |
+| 45 | `iki03lk8qjlfg7f1gonppt6q` | Backlog V3 : extensions hors-ligne gratuites (contenus additionnels, Battle locale, défis locaux) | low | done |
+| 46 | `gznbnh9i1fo2w5rfeypsn2n8` | Comportement hors-piste et récupération : ralentissement, chrono, replacement, vitesse réduite, mauvais sens | high | done |
+| 47 | `yknx4rnu462pi4xxh6e5k1l0` | Garantir l'absence totale d'options payantes (aucun achat intégré, pub, abonnement ni monnaie premium) | high | done |
 
-IDs complets et descriptions : dans Kaneo. Détail des jalons :
-`docs/wiki/Feuille-de-route-Desktop-Mobile.md`.
+Les descriptions détaillées et les commentaires de preuves (livrables, commandes,
+commit) sont dans Kaneo ; Kaneo reste la source de vérité pour le statut des
+tâches. Détail des jalons : `docs/wiki/Feuille-de-route-Desktop-Mobile.md`.
 
 ## 4. Outils et chaîne d'assets (Sculta)
 
