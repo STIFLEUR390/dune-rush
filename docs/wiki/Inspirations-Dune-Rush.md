@@ -14,8 +14,10 @@ Dune Rush. Chaque ligne est reliée à une tâche Kaneo.
    risqués doivent battre la chance seule.
 4. **Chaos équitable** : les items renversent la course, mais chacun a un
    contre-jeu ou une fenêtre d'esquive.
-5. **Jeu premium, hors-ligne, respectueux** : aucun achat intégré, aucune
-   publicité, aucune collecte de données, aucun serveur, aucun compte.
+5. **Sans option payante, hors-ligne, respectueux** : aucun achat intégré,
+   aucune monnaie premium, aucune publicité, aucun abonnement, aucune collecte
+   de données, aucun serveur, aucun compte. Tout se débloque en jouant
+   (tâche n°47).
 
 ## 2. Tableau des mécaniques → décision
 
@@ -30,14 +32,15 @@ Dune Rush. Chaque ligne est reliée à une tâche Kaneo.
 | Item qui cible le leader | Présent selon les power-ups | Carapace à épines très punitive | **Exclu** tel quel : effets de zone bornés et esquivables | n°35 |
 | Capacités de pilotes | Capacité spéciale par pilote | Statistiques + objets propres | 3–4 pilotes originaux avec spéciale chargée + stats lisibles | n°35 |
 | Raccourcis et hazards | Raccourcis cachés, rampes, créatures | Circuits à lignes multiples | 1 raccourci risqué par circuit, tremplin, barils, hazards originaux | n°27, n°34 |
+| Hors-piste et déviation | Ralentit hors-piste ; hors limites / bloqué / contresens → reset au milieu de la route sans élan ; « Out of Bounds » / « Wrong Way » | Hors-piste ralentit et bloque le drift ; chute → Lakitu (délai, perte de temps, jusqu'à 3 pièces) ; contresens ~10–15 s → retourné | Voir [Comportement-Hors-Piste](Comportement-Hors-Piste.md) : hors-piste ×0,72 sans reset ; hors corridor 1,5 s → replacement, vitesse 30 %, invulnérabilité 1,5 s ; bloqué 2 s ; mauvais sens alerte 1 s / reset 4 s ; jamais de téléportation en avant ni devant une rampe | n°46 |
 | Coupes et classes | Championnats, difficultés, handicaps | Coupes de 4, 50→200cc, Miroir | Coupe Lagon (4 circuits), 4 classes de vitesse, difficulté réglable, Miroir en extension | n°34 |
 | Modes hors-ligne | Aventure, Drift Attack, défis, écran partagé | Grand Prix, Time Trial + ghost, Bataille, écran partagé | Aventure/Carrière, Contre-la-montre + fantôme local, Drift Attack, écran partagé 2 joueurs | n°36 |
 | Règles personnalisées | Game Crafting (règles, modificateurs) | Options de course | Mode « règles personnalisées » local (Low Gravity, Big Tires, fausse boîte, nombre de tours) en V3 | n°45 |
-| Améliorations de véhicule | Stats vitesse/accélération/handling/strength, paliers 250/500/1000HP (Fandom) | Combinaisons personnage/véhicule | Reporté en V3 : customisation légère par pièces sans déséquilibrer, pas de F2P | n°45 |
-| Accessibilité | Auto-accélération, difficulté, handicaps | Smart Steering, auto-accél. | Auto-accélération, aide trajectoire option, réduction des effets, remapping, haptique optionnelle | n°31, n°39 |
+| Améliorations de véhicule | Stats vitesse/accélération/handling/strength, paliers 250/500/1000HP (Fandom) | Combinaisons personnage/véhicule | Reporté en V3 : customisation légère par pièces débloquées en jouant, jamais contre paiement | n°45 |
+| Accessibilité | Auto-accélération, difficulté, handicaps | Smart Steering, auto-accél. | Auto-accélération, aide trajectoire option (sans supprimer le drift récompensé), réduction des effets, remapping, haptique optionnelle | n°31, n°39 |
 | Écran partagé local | 2–4 joueurs (jusqu'à 8 en règles perso) | Jusqu'à 4 joueurs | 2 joueurs locaux au lancement Godot | n°36 |
 | Online / réseau | Tournois en ligne dans BBR2 | Modes en ligne | **Hors périmètre définitif** — aucun serveur, aucun compte | — |
-| Monétisation | Free-to-play + achats mobiles | Jeu premium | Premium, sans IAP ni publicité | n°44 |
+| Options payantes | Free-to-play + gemmes achetables | Jeu payant, pas d'IAP | **Aucune option payante** : pas d'IAP, pas de gemmes achetables, pas de pub, pas d'abonnement, pas de DLC payant ; tout est déblocable en jouant | n°47 |
 
 ## 3. Ce qui distingue Dune Rush (identité originale)
 
@@ -48,8 +51,10 @@ Dune Rush. Chaque ligne est reliée à une tâche Kaneo.
 - **Technique** : Godot 4.x, GDScript, GLB générés par Sculta, desktop
   (Windows/Linux/macOS) et mobile (Android/iOS), 60 fps desktop / 30+ fps
   mobile.
-- **Éthique** : pas de online, pas de compte, pas de trackers, pas de
-  monétisation prédatrice ; tout le contenu est jouable hors-ligne.
+- **Éthique** : pas de online, pas de compte, pas de trackers, **aucune option
+  payante** (pas d'achat intégré, pas de monnaie premium, pas de pub, pas
+  d'abonnement, pas de DLC payant) ; tout le contenu est jouable hors-ligne et
+  se débloque en jouant.
 
 ## 4. Garde-fous propriété intellectuelle
 
@@ -67,9 +72,10 @@ Dune Rush. Chaque ligne est reliée à une tâche Kaneo.
 
 ## 5. Ce qu'on retient pour la suite
 
-- Les **tâches Kaneo n°24 à n°45** couvrent la migration Godot, le portage du
-  vertical slice, le contenu supplémentaire, les modes hors-ligne, les builds
-  desktop/mobile, la QA et la release (voir
+- Les **tâches Kaneo n°24 à n°47** couvrent la migration Godot, le portage du
+  vertical slice, le comportement hors-piste/récupération (n°46), le contenu
+  supplémentaire, les modes hors-ligne, les builds desktop/mobile, la QA, la
+  revue « zéro option payante » (n°47) et la release (voir
   [Feuille-de-route-Desktop-Mobile](Feuille-de-route-Desktop-Mobile.md)).
 - Le **vertical slice PixiJS** reste la référence de game feel : on doit
   retrouver les mêmes sensations (drift, turbo start, items, course en 3

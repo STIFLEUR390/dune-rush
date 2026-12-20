@@ -3,12 +3,12 @@
 > **Mise à jour du 20/12/2026** : la cible finale est désormais un jeu
 > **bureau + mobile sous Godot 4**, **sans version web comme produit** et
 > **sans mode en ligne ni en réseau**. Le backlog actif est constitué des
-> **tâches Kaneo n°24 à n°45**, détaillées dans
+> **tâches Kaneo n°24 à n°47**, détaillées dans
 > [`docs/wiki/Feuille-de-route-Desktop-Mobile.md`](wiki/Feuille-de-route-Desktop-Mobile.md).
 > Ce document V2 (écrit pour le prototype PixiJS le 19/12/2026) est conservé
 > pour mémoire ; les éléments « en ligne » en sont **retirés/abandonnés**.
 
-## Ce qui passe dans le nouveau plan (tâches n°24–45)
+## Ce qui passe dans le nouveau plan (tâches n°24–47)
 
 - Migration Godot 4 desktop + mobile : n°24–26.
 - Parité du vertical slice (circuit, physique, IA/items, caméra, UI, audio,

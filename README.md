@@ -6,14 +6,16 @@ power-ups.
 
 ## Orientation du projet (20/12/2026)
 
-- **Cible finale : bureau (Windows/Linux/macOS) et mobile (Android/iOS)** sous
-  **Godot 4.x / GDScript**, **sans version web comme produit** et **sans mode
-  en ligne ni en réseau** (solo + écran partagé local uniquement).
-- Le **prototype PixiJS ci-dessous** (vertical slice web, 25 tests, déployé)
-  reste la **référence de game feel** et un tag d'archive (`web-prototype`).
+- **Depuis le 20/12/2026** : cible **bureau (Windows/Linux/macOS) + mobile
+  (Android/iOS)** sous **Godot 4.x / GDScript**, **sans version web comme
+  produit**, **sans mode en ligne ni en réseau** (solo + écran partagé local) et
+  **sans aucune option payante** (pas d'IAP, pub, abonnement, monnaie premium
+  ni DLC payant ; tout se débloque en jouant). Le **prototype PixiJS ci-dessous**
+  (vertical slice web, 25 tests, déployé) reste la **référence de game feel** et
+  un tag d'archive (`web-prototype`).
 - **Wiki de design** : [`docs/wiki/Home.md`](docs/wiki/Home.md) — Beach Buggy
   Racing, mécaniques Mario Kart, inspirations et feuille de route.
-- **Backlog actif** : tâches Kaneo **n°24 à n°45** (migration Godot, portage,
+- **Backlog actif** : tâches Kaneo **n°24 à n°47** (migration Godot, portage,
   contenu, modes hors-ligne, builds desktop/mobile, QA, release). Roadmap :
   [`docs/wiki/Feuille-de-route-Desktop-Mobile.md`](docs/wiki/Feuille-de-route-Desktop-Mobile.md).
 

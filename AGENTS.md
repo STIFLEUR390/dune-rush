@@ -12,7 +12,7 @@ Ce fichier complète `~/.config/opencode/AGENTS.md` (global).
   (Windows/Linux/macOS) + mobile (Android/iOS)** sous **Godot 4.x / GDScript**,
   **sans version web comme produit et sans mode en ligne/réseau**. Le prototype
   PixiJS web ci-dessous est conservé comme référence (`web-prototype`). Voir
-  `docs/wiki/Feuille-de-route-Desktop-Mobile.md` et les tâches Kaneo n°24–45.
+  `docs/wiki/Feuille-de-route-Desktop-Mobile.md` et les tâches Kaneo n°24–47.
 - **Wiki de design** : `docs/wiki/` (accueil `docs/wiki/Home.md`) — Beach Buggy
   Racing, mécaniques Mario Kart, inspirations et feuille de route. Prochaine
   action produit : tâche Kaneo n°24 (ADR Godot).
@@ -86,7 +86,7 @@ references/                  # key art, concept buggy, maquette gameplay, icône
      déploiement (tâche n°22) ou relation destructive.
 - **Backlog prototype web (tâches n°1–23) : toutes `done`** (vertical slice
   PixiJS déployé). Le nouveau backlog **Godot desktop + mobile** correspond aux
-  tâches **n°24 à n°45**, toutes en `to-do` :
+  tâches **n°24 à n°47**, toutes en `to-do` :
 
 | # | Titre | Priorité |
 |---|---|---|
@@ -111,7 +111,9 @@ references/                  # key art, concept buggy, maquette gameplay, icône
 | 42 | Revue propriété intellectuelle : inspiration mécaniques uniquement | high |
 | 43 | Archiver le prototype PixiJS web et extraire le bilan | low |
 | 44 | Préparation release : packaging, fiches magasins/itch.io, confidentialité (après validation) | low |
-| 45 | Backlog V3 : extensions hors-ligne (DLC, Battle locale, défis locaux) | low |
+| 45 | Backlog V3 : extensions hors-ligne gratuites (contenus additionnels, Battle locale, défis locaux) | low |
+| 46 | Comportement hors-piste et récupération : ralentissement, chrono, replacement, vitesse réduite, mauvais sens | high |
+| 47 | Garantir l'absence totale d'options payantes (aucun achat intégré, pub, abonnement ni monnaie premium) | high |
 
 IDs complets et descriptions : dans Kaneo. Détail des jalons :
 `docs/wiki/Feuille-de-route-Desktop-Mobile.md`.
@@ -158,11 +160,18 @@ sculta eval --strict --scene \
 
 - **Cible finale (20/12/2026)** : desktop (Windows/Linux/macOS) + mobile
   (Android/iOS), Godot 4.x + GDScript, **sans web comme produit, sans mode en
-  ligne ni en réseau** (solo + écran partagé local uniquement). Premium, sans
-  IAP/publicité/tracking. Source de vérité : wiki `docs/wiki/`, GDD pour le
+  ligne ni en réseau** (solo + écran partagé local uniquement), **sans aucune
+  option payante** (ni IAP, ni pub, ni abonnement, ni monnaie premium), sans
+  collecte de données. Source de vérité : wiki `docs/wiki/`, GDD pour le
   contenu du prototype.
 - **Inspiration** : mécaniques génériques de Beach Buggy Racing et Mario Kart
   uniquement ; aucun nom, personnage, circuit, item ou asset copié (tâche n°42).
+  Wikis de référence : `docs/wiki/` (dont `Comportement-Hors-Piste.md` pour la
+  spec chiffrée hors-piste/récupération, tâche n°46).
+- **Aucune option payante** : pas d'IAP, pas de monnaie premium, pas de pub,
+  pas d'abonnement, pas de pass, pas de DLC payant, pas de loot box ; tout se
+  débloque en jouant (tâche n°47). Ne jamais réintroduire de SDK de
+  monétisation/publicité.
 - **Prototype web (référence)** : `docs/gdd.md` décrit le vertical slice
   PixiJS (1 circuit, 1 buggy, 4 IA, 3 power-ups, 2 slots, menus + HUD +
   résultats, audio, sauvegarde locale). Contrôles : clavier (flèches + ZQSD),

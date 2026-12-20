@@ -5,9 +5,12 @@
 >
 > **Mise à jour 2026-12-20** : ce GDD décrit le contenu du prototype web PixiJS
 > (référence de game feel). La cible finale est désormais un jeu **bureau +
-> mobile sous Godot 4**, **sans web comme produit et sans mode en ligne ou en
-> réseau** (solo + écran partagé local uniquement). Voir le wiki
-> `docs/wiki/` et les tâches Kaneo n°24 à n°45.
+> mobile sous Godot 4**, **sans web comme produit, sans mode en ligne ou en
+> réseau** (solo + écran partagé local uniquement) et **sans aucune option
+> payante** (ni IAP, ni publicité, ni abonnement, ni monnaie premium, ni DLC
+> payant ; tout se débloque en jouant). Voir le wiki `docs/wiki/` (dont
+> `Comportement-Hors-Piste.md` pour le comportement hors-piste/récupération) et
+> les tâches Kaneo n°24 à n°47.
 
 ## 1. Fiche résumé
 

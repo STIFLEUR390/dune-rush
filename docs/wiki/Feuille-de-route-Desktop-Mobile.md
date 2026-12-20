@@ -7,7 +7,11 @@
   (`web-prototype`), pas le produit.
 - **Aucun mode en ligne ni en réseau** : solo + multijoueur local (écran
   partagé 2 joueurs). Aucun serveur, aucun compte, aucun classement en ligne.
-- **Premium, hors-ligne, sans collecte de données**.
+- **Aucune option payante** : aucun achat intégré (IAP), aucune monnaie
+  premium achetable, aucune publicité, aucun abonnement, aucun pass, aucun DLC
+  payant, aucun coffre/loot box. Tout le contenu se débloque uniquement en
+  jouant (tâche n°47).
+- **Hors-ligne, sans collecte de données** (aucun serveur, aucun compte).
 - **Godot 4.x stable + GDScript typé** (C# écarté pour rester exportable
   partout, y compris sur mobile). Renderer et réglages graphiques adaptés aux
   cibles (Compatibility/Mobile selon les appareils).
@@ -32,7 +36,7 @@
   (bus et assets), sauvegarde `user://`, entrées desktop/mobile.
 - Builds et déploiement (desktop + mobile, CI).
 
-## 4. Jalons et tâches Kaneo (n°24 à n°45)
+## 4. Jalons et tâches Kaneo (n°24 à n°47)
 
 ### Jalon M0 — Décision et fondations (n°24–26)
 
@@ -53,9 +57,11 @@
 | 31 | UI/HUD et menus Godot (Control) desktop + tactile | high | parcours complet sans souris, mobile lisible |
 | 32 | Audio Godot : bus, musique, moteur et SFX | medium | volumes/mute, pas de coupure |
 | 33 | Sauvegarde et progression Godot (`user://`) | medium | tests défauts/corrompu/aller-retour |
+| 46 | Comportement hors-piste et récupération : ralentissement, chrono, replacement, vitesse réduite, mauvais sens | high | spec [Comportement-Hors-Piste](Comportement-Hors-Piste.md), tests headless, joueur + IA identiques |
 
 **Sortie de M1** : une course complète jouable en Godot sur desktop et sur un
-appareil/simulateur mobile, avec les mêmes règles que le prototype PixiJS.
+appareil/simulateur mobile, avec les mêmes règles que le prototype PixiJS,
+plus le comportement hors-piste/récupération complet (n°46).
 
 ### Jalon M2 — Contenu et identité (n°34–35)
 
@@ -80,6 +86,7 @@ appareil/simulateur mobile, avec les mêmes règles que le prototype PixiJS.
 | 40 | Tests automatisés Godot et QA desktop/mobile | medium | suite CI verte + checklist QA |
 | 41 | Documentation développeur Godot, wiki et crédits | medium | doc suffisante pour lancer/contribuer |
 | 42 | Revue propriété intellectuelle : inspiration mécaniques uniquement | high | checklist IP dans `docs/legal` |
+| 47 | Garantir l'absence totale d'options payantes (aucun achat intégré, pub, abonnement ni monnaie premium) | high | checklist « zéro option payante » signée, aucun SDK monétisation, aucun écran d'achat |
 
 ### Jalon M5 — Release (n°43–45)
 
@@ -87,7 +94,7 @@ appareil/simulateur mobile, avec les mêmes règles que le prototype PixiJS.
 |---|---|---|---|
 | 43 | Archiver le prototype PixiJS web et extraire le bilan | low | tag `web-prototype`, note de bilan |
 | 44 | Préparation release : packaging, fiches, confidentialité (après validation) | low | dossier de release prêt ; publication après accord |
-| 45 | Backlog V3 : extensions hors-ligne (DLC, Battle locale, défis locaux) | low | backlog priorisé |
+| 45 | Backlog V3 : extensions hors-ligne gratuites (contenus additionnels, Battle locale, défis locaux) | low | backlog priorisé, aucun DLC payant |
 
 ## 5. Définition de « prêt à publier » (cible)
 
@@ -96,17 +103,26 @@ appareil/simulateur mobile, avec les mêmes règles que le prototype PixiJS.
 - 8–10 items + 3–4 pilotes à spéciale ; équilibrage testé.
 - Modes : Aventure/Carrière, Championnat/Coupe, Contre-la-montre + fantôme
   local, Drift Attack, écran partagé 2 joueurs.
+- Comportement hors-piste/récupération de la spec
+  [Comportement-Hors-Piste](Comportement-Hors-Piste.md) : ralentissement,
+  chrono, replacement à vitesse réduite, mauvais sens, kart bloqué, mêmes
+  règles pour les IA.
 - 60 fps desktop, 30+ fps mobile cible ; builds Windows/Linux/macOS + Android
   (iOS préparé, publication selon comptes développeur).
 - Accessibilité : auto-accélération, aides optionnelles, réduction des effets,
   remapping, manettes, safe areas, pause en arrière-plan.
 - Aucun réseau, aucun compte, aucune collecte de données ; sauvegarde locale
   fiable ; crédits et licences complets ; revue IP passée.
+- **Aucune option payante** : aucun IAP, aucune monnaie premium, aucune pub,
+  aucun abonnement, aucun pass, aucun DLC payant, aucun écran d'achat ; tous
+  les déblocages se font en jouant.
 
 ## 6. Hors-scope définitif
 
 - Version web comme produit (le prototype reste une archive/référence).
 - Multijoueur en ligne, coopération réseau, tournois en ligne, comptes joueurs,
   classements serveur, cloud saves.
-- Free-to-play, publicités, loot boxes, achats intégrés.
+- **Toute option payante** : free-to-play, achats intégrés, monnaie premium,
+  publicités, abonnements, pass, loot boxes, DLC payants, contenus exclusifs
+  payants. Le jeu est complet et se débloque uniquement en jouant.
 - Copie de contenus Beach Buggy Racing, Mario Kart ou d'autres jeux.

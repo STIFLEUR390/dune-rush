@@ -65,7 +65,8 @@ Les éléments entre guillemets sont des termes officiels ou d'usage courant.
     **point d'interrogation jaune** (« power-up spheres ») : rouler dedans
     place un item dans l'emplacement de droite. Les 27 power-ups listés sont
     débloqués au départ pour 8 d'entre eux, les autres s'achètent avec des
-    **gemmes** (monnaie premium sur mobile/PC).
+    **gemmes** (monnaie premium sur mobile/PC). Dans Dune Rush, ces gemmes
+    n'existent pas : aucun achat, tout se débloque en jouant (tâche n°47).
   - Dans **BBR2**, les guides décrivent **2 emplacements** et un **deck
     personnalisable** ; les items s'améliorent et se débloquent au fil de la
     progression.
@@ -77,6 +78,35 @@ Les éléments entre guillemets sont des termes officiels ou d'usage courant.
   de l'écran indique l'auteur et l'arme (`Pilote = Power-up`), puis le kart
   réapparaît après quelques secondes avec une **invulnérabilité clignotante
   d'environ 5 s**.
+
+### Hors-piste et réinitialisation (Fandom, avis, guides)
+
+- **Hors-piste** : rouler en dehors de la route ralentit le kart (terrain plus
+  accidenté) ; on peut continuer un moment, mais on perd du temps (avis
+  Miketendo64, Pure Nintendo).
+- **Sortie de route / hors limites** : le jeu déclenche un **« Out of Bounds »**
+  puis réinitialise le kart (reset) ; il affiche aussi **« Wrong Way »** à
+  contresens. Sont documentés comme causes de reset : sortir du circuit, rester
+  coincé, rouler dans le mauvais sens, ou être touché par un item qui
+  réinitialise (PSNProfiles, guides).
+- **Effet du reset** : le kart est replacé **au milieu de la route, sans
+  élan** (PSNProfiles) ; un avis BBR2 décrit un **respawn lent** où il faut
+  attendre que le jeu pousse le kart sur la piste (GertLushGaming). Le temps
+  perdu fait souvent reculer de plusieurs places (Miketendo64).
+- **Items** : la plupart des armes forcent un reset (pilote éjecté, voiture
+  projetée, puis retour avec invulnérabilité clignotante ~5 s — Fandom). Le
+  **Basic Shield** évite le reset et ne fait que pousser légèrement.
+- **Correctifs BBR2** (notes Vector Unit) : *Warp* peut récupérer d'une zone
+  hors limites, la capacité de *Leeta* protège des sorties de route, la
+  récupération après tonneau a été accélérée. Un bug de *Wasteland* remettait
+  le kart avant une rampe sans assez de vitesse → ne jamais réapparaître devant
+  un saut qui exige de l'élan.
+- **Durée exacte** : Vector Unit ne publie pas de chrono officiel ; le
+  comportement dépend de zones/seuils (hors-piste, hors limites, bloqué,
+  contresens). Dune Rush définit donc ses propres chronos explicites.
+
+➡️ Comparaison BBR / Mario Kart et **spécification chiffrée Dune Rush** :
+[Comportement-Hors-Piste](Comportement-Hors-Piste.md) (tâche n°46).
 
 ## 4. Circuits, raccourcis et dangers
 

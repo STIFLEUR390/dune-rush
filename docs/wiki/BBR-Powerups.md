@@ -110,8 +110,9 @@ comme une liste à recopier :
 - **Trop d'items à la fois** au démarrage : le joueur débutant ne peut pas
   mémoriser 45 effets ; on commence avec 3–4 puis on élargit.
 - **Effets visuels illisibles** qui masquent la piste ou les projectiles.
-- **Monétisation intrusive** (coffres payants, énergie) : Dune Rush est un jeu
-  premium sans collecte de données ni achat dans le jeu.
+- **Monétisation intrusive** (coffres payants, énergie) : Dune Rush n'a
+  **aucune option payante** — ni achat intégré, ni monnaie premium, ni
+  publicité, ni abonnement — et ne collecte aucune donnée.
 
 ## 4. Roster proposé pour Dune Rush
 

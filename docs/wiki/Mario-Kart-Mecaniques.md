@@ -5,6 +5,15 @@ choisir ce qui rend une course **juste, lisible et palpitante**. On parle ici
 de **mécaniques génériques** ; aucun nom, personnage, circuit, objet ou asset
 Nintendo ne sera utilisé dans Dune Rush.
 
+Sources principales : les bases officielles Nintendo, le *Super Mario Wiki* et
+le **Mario Kart Racing Wiki (Fandom)** (`mariokart.fandom.com`, base
+communautaire centrée sur la série Mario Kart depuis 2007), dont les pages
+*Drift*, *Mini-Turbo*, *Lakitu*, *Wrong Way*, *Item Box*, *Double Item Box*,
+*Smart Steering*, *Engine Class*, *Grand Prix*, *Battle Mode*, *Fake Item Box*,
+*Spiny Shell*, *Super Horn*, *Bullet Bill*, *Starman* et *Ultra Shortcut* ont
+été consultées le 20/12/2026. Les détails issus de cette source sont signalés
+« (Fandom) ».
+
 ## 1. Drift, dérapage et mini-turbos
 
 - **Déclenchement** : en tournant, on maintient la touche de drift (souvent
@@ -22,6 +31,24 @@ Nintendo ne sera utilisé dans Dune Rush.
 - **Équilibre** : tenir un drift plus longtemps n'est pas toujours optimal ;
   un virage court se négocie mieux avec un palier 1 propre qu'en cherchant le
   palier 3 et en touchant le mur.
+
+### Précisions du Mario Kart Racing Wiki (Fandom)
+
+- **Nom historique** : le drift s'appelait *powersliding* avant *Mario Kart
+  Wii* ; dans la plupart des épisodes, on amorce un petit saut avant de
+  tourner, puis on maintient le dérapage.
+- **Signaux de charge** : la fumée passe du blanc au jaune puis à
+  l'orange/rouge selon les épisodes ; dans *Mario Kart 8 Deluxe*, les
+  étincelles passent par **3 niveaux** (bleu, orange, rose/violet) et
+  l'Ultra Mini-Turbo (3e niveau) est désactivé quand l'assistance de direction
+  (*Smart Steering*) est active.
+- **Variantes selon les épisodes** : dans *Super Mario Kart*, un drift continu
+  d'environ 3 s donne le mini-turbo ; dans *Mario Kart 64*, on alterne
+  contre-braquage / retour dans le sens du virage pour faire jaunir la fumée ;
+  les jeux suivants ont chacune leur timing.
+- **Smart Steering** (Fandom) : en mode assisté, le kart suit le bord de la
+  piste et **ne peut plus sortir dans le hors-piste**, mais l'Ultra Mini-Turbo
+  et les raccourcis hors-piste deviennent inaccessibles.
 
 ### Ce qu'on retient
 
@@ -62,6 +89,28 @@ Nintendo ne sera utilisé dans Dune Rush.
   - **Armes multiples** : Fleur de feu, Plante Piranha, Boomerang, Crazy 8…
 - **Lecture / contre-jeu** : chaque item a une contre-mesure ou une fenêtre
   d'esquive ; les sons et effets sont immédiatement reconnaissables.
+
+### Précisions du Mario Kart Racing Wiki (Fandom)
+
+- **Item Box** : le tirage est pondéré par la position — les derniers ont plus
+  de chances de recevoir des objets puissants (étoile, Bullet Bill, etc.), les
+  premiers des objets défensifs/simples (banane, carapace verte). Les joueurs
+  au milieu reçoivent des items intermédiaires.
+- **Double Item Box** : apparaît dans *Double Dash!!* et *Mario Kart 8 Deluxe* ;
+  elle remplit les **deux emplacements** (un par personnage dans *Double
+  Dash!!*, deux items en solo dans MK8D) et se trouve souvent dans les
+  raccourcis.
+- **Fake Item Box** : fausse boîte (question mark à l'envers) qui agit comme
+  une mine et retourne le kart ; plutôt donnée aux premiers ; absente des
+  épisodes récents.
+- **Objets de rattrapage / défense** : *Starman* (invincibilité + vitesse),
+  *Bullet Bill* (transformation guidée très rapide, surtout obtenue en fond de
+  peloton), *Super Horn* (onde de choc qui bloque les objets entrants, y
+  compris la carapace à épines), *Spiny Shell* (vise le leader — mécanique
+  emblématique mais très punitive, que nous n'incluons pas telle quelle).
+- **Équilibrage** : dans *Mario Kart 8 Deluxe*, la distribution des items
+  dépend de la distance **et** du classement (MarioWiki), alors que les
+  épisodes précédents se basaient surtout sur la distance.
 
 ### Ce qu'on retient
 
@@ -104,6 +153,32 @@ Nintendo ne sera utilisé dans Dune Rush.
   déséquilibrés (tâche n°35).
 - **Assistances à l'accessibilité** : auto-accélération, aide à la trajectoire
   (option), réduction des effets (tâche n°39).
+
+## 3 bis. Hors-piste, chute, mauvais sens et assistances (Fandom + Nintendo)
+
+- **Hors-piste** : herbe, sable, neige ou terre ralentissent fortement le kart
+  et **empêchent de drifter** ; un champignon ou l'étoile permettent de
+  traverser le hors-piste sans ralentir (guide officiel Nintendo / Prima). Des
+  tuyaux ou obstacles placés dans le hors-piste arrêtent net un kart qui tente
+  de couper (Prima).
+- **Chute / hors limites** : tomber dans le vide, l'eau profonde ou la lave
+  fait intervenir **Lakitu**, qui repêche le kart à la pêche et le repose sur
+  la piste après un court délai, sans élan ; on perd beaucoup de temps, et
+  dans plusieurs épisodes (Super Mario Kart, Super Circuit, MK7, MK8, MK8 Deluxe)
+  Lakitu prélève jusqu'à **3 pièces** (MarioWiki/Fandom). Taper l'accélérateur
+  à l'atterrissage après la dépose donne un petit **recovery boost** (Fandom).
+- **Mauvais sens** : Lakitu affiche un panneau « Wrong Way » ; dans MK8/MK8
+  Deluxe, après environ **10 à 15 s** à contresens, il retourne le kart dans le
+  bon sens (Fandom, pages *Wrong Way* et *Lakitu*).
+- **Ultra Shortcut** : certains raccourcis sautent un checkpoint clé ; ils sont
+  considérés comme des glitches dans certaines catégories de speedrun (Fandom)
+  — le jeu valide donc les tours par checkpoints, comme nous.
+- **Smart Steering** : empêche de sortir de la route, au prix de l'Ultra
+  Mini-Turbo et de l'accès aux raccourcis hors-piste (Fandom).
+
+➡️ Détail comparé, sources et **spécification chiffrée Dune Rush** (chrono
+hors corridor, replacement, vitesse réduite, mauvais sens, kart bloqué) :
+[Comportement-Hors-Piste](Comportement-Hors-Piste.md) (tâche Kaneo n°46).
 
 ## 4. Ce qu'on ne copie pas
 

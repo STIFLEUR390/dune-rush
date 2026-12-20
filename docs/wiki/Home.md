@@ -29,6 +29,15 @@ complètent les fiches officielles Vector Unit et sont recoupées quand c'est
 possible. Il existe aussi un wiki Fandom distinct pour BBR2
 (`beachbuggyracing2.fandom.com`).
 
+Le **Mario Kart Racing Wiki** (Fandom, `mariokart.fandom.com`) a également été
+consulté le 20/12/2026 (21 pages : Drift, Mini-Turbo, Lakitu, Wrong Way, Item
+Box, Double Item Box, Smart Steering, Engine Class, Grand Prix, Battle Mode,
+Fake Item Box, Spiny Shell, Super Horn, Bullet Bill, Starman, Ultra Shortcut,
+etc.) ; ses apports sont signalés « (Fandom) » dans
+[Mario-Kart-Mecaniques](Mario-Kart-Mecaniques.md). Voir aussi la page dédiée
+au comportement hors-piste et à la récupération :
+[Comportement-Hors-Piste](Comportement-Hors-Piste.md).
+
 ## Sommaire
 
 | Page | Contenu |
@@ -38,9 +47,21 @@ possible. Il existe aussi un wiki Fandom distinct pour BBR2
 | [BBR-Powerups](BBR-Powerups.md) | Catégories, exemples documentés, deck personnalisé et leçons de design |
 | [BBR-Circuits-Personnages](BBR-Circuits-Personnages.md) | Thèmes de circuits, raccourcis, pilotes et véhicules |
 | [Mario-Kart-Mecaniques](Mario-Kart-Mecaniques.md) | Drift 3 paliers, items, distribution pondérée, coupes, assistances |
+| [Comportement-Hors-Piste](Comportement-Hors-Piste.md) | Hors-piste, sortie de route, mauvais sens, chronos et replacement (BBR, Mario Kart, spec Dune Rush) |
 | [Inspirations-Dune-Rush](Inspirations-Dune-Rush.md) | Tableau mécanique → BBR → Mario Kart → décision pour Dune Rush |
-| [Feuille-de-route-Desktop-Mobile](Feuille-de-route-Desktop-Mobile.md) | Migration Godot 4 desktop + mobile, jalons et tâches Kaneo n°24 à n°45 |
+| [Feuille-de-route-Desktop-Mobile](Feuille-de-route-Desktop-Mobile.md) | Migration Godot 4 desktop + mobile, jalons et tâches Kaneo n°24 à n°47 |
 | [Sources](Sources.md) | Liens utilisés pour rédiger ce wiki |
+
+## Règles produit non négociables
+
+- **Aucune option payante** : pas d'achats intégrés (IAP), pas de monnaie
+  premium achetables (gemmes), pas de publicité, pas d'abonnement, pas de pass,
+  pas de loot boxes. Toutes les livrées, pilotes, circuits, items et modes se
+  débloquent **uniquement en jouant** (pièces/étoiles/trophées gagnés en
+  course). Voir tâche Kaneo n°47.
+- **Aucun mode en ligne ni en réseau** : solo + écran partagé local.
+- **Cible desktop + mobile** sous Godot 4 ; le prototype web PixiJS reste une
+  référence/tag d'archive.
 
 ## Comment lire ce wiki
 

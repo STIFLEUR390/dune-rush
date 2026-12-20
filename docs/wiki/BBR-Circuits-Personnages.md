@@ -110,7 +110,8 @@ circuits citent notamment :
 
 - Aucun nom, design, modèle, circuit, logo, musique ou texte de BBR.
 - Pas de collection de 40+ véhicules ni de boutique F2P au lancement : on
-  reste sur un jeu premium, lisible, sans monétisation intrusive.
+  reste sur un jeu complet et lisible, sans aucune option payante ni
+  monétisation.
 - Pas de mondes copiés : nos thèmes s'inspirent de genres (jungle, pyramides,
   glace…) et non des mises en scène précises de BBR.
 

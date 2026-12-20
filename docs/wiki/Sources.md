@@ -79,6 +79,60 @@ récupérées) :
   https://beachbuggyracing.fandom.com/wiki/Basic_Shield
 - Wiki Fandom distinct pour BBR2 : https://beachbuggyracing2.fandom.com/
 
+## Mario Kart Racing Wiki (Fandom)
+
+Base communautaire consacrée à la série Mario Kart (créée le 8 novembre 2007),
+consultée le 20/12/2026 (21 pages récupérées via l'API MediaWiki) :
+
+- Accueil : https://mariokart.fandom.com/wiki/Mario_Kart_Racing_Wiki:Main_Menu
+- Drift : https://mariokart.fandom.com/wiki/Drift
+- Mini-Turbo : https://mariokart.fandom.com/wiki/Mini-Turbo
+- Ultra Mini-Turbo : https://mariokart.fandom.com/wiki/Ultra_Mini-Turbo
+- Lakitu : https://mariokart.fandom.com/wiki/Lakitu
+- Wrong Way : https://mariokart.fandom.com/wiki/Wrong_Way
+- Item Box : https://mariokart.fandom.com/wiki/Item_Box
+- Double Item Box : https://mariokart.fandom.com/wiki/Double_Item_Box
+- Fake Item Box : https://mariokart.fandom.com/wiki/Fake_Item_Box
+- Smart Steering : https://mariokart.fandom.com/wiki/Smart_Steering
+- Engine Class : https://mariokart.fandom.com/wiki/Engine_Class
+- Grand Prix : https://mariokart.fandom.com/wiki/Grand_Prix
+- Battle Mode : https://mariokart.fandom.com/wiki/Battle_Mode
+- 200cc : https://mariokart.fandom.com/wiki/200cc
+- Ultra Shortcut : https://mariokart.fandom.com/wiki/Ultra_Shortcut
+- Spiny Shell : https://mariokart.fandom.com/wiki/Spiny_Shell
+- Super Horn : https://mariokart.fandom.com/wiki/Super_Horn
+- Bullet Bill : https://mariokart.fandom.com/wiki/Bullet_Bill
+- Starman : https://mariokart.fandom.com/wiki/Starman
+- Coin : https://mariokart.fandom.com/wiki/Coin
+
+## Comportement hors-piste et récupération
+
+- Nintendo — *Beginner Basics for Mario Kart 8 Deluxe* (hors-piste, Lakitu) :
+  https://www.nintendo.com/jp/ichikara/aabpa/index_en.html
+- Super Mario Wiki — *Lakitu (Mario Kart referee)* :
+  https://www.mariowiki.com/Lakitu_(Mario_Kart_referee)
+- Super Mario Wiki — *Mario Kart 7 in-game statistics* (stats Off-Road) :
+  https://www.mariowiki.com/Mario_Kart_7_in-game_statistics
+- Prima Games — *Mario Kart 8 Deluxe Starter Guide* (hors-piste, tuyaux) :
+  https://repo.mariocube.com/Wallpapers/my.nintendo.com/Prima%20Official%20Starter%20Guide%20-%20Mario%20Kart%208%20Deluxe/Mario_Kart_8_Deluxe_Starter_Guide.pdf
+- Miketendo64 — test de *Beach Buggy Racing* (ralentissement hors-piste,
+  respawn) :
+  https://miketendo64.com/2017/09/13/review-beach-buggy-racing-nintendo-switch/
+- Pure Nintendo — test de *Beach Buggy Racing* (hors limites) :
+  https://purenintendo.com/review-beach-buggy-racing-nintendo-switch/
+- PSNProfiles — guide des trophées *Beach Buggy Racing* (causes de reset,
+  reset au milieu de la route sans élan, Basic Shield) :
+  https://psnprofiles.com/guide/9964-beach-buggy-racing-trophy-guide
+- GertLushGaming — test de *Beach Buggy Racing 2: Island Adventure* (respawn
+  lent) :
+  https://gertlushgaming.co.uk/beach-buggy-racing-2-island-adventure-review-playstation-4/
+- Vector Unit — *BBR2 Update 2022.06.01* (Warp hors limites, récupération) :
+  https://www.vectorunit.com/blog-posts/2022/5/31/bbr2-update-20220601
+- Vector Unit — *November Update 2025* (capacité de Leeta hors limites) :
+  https://www.vectorunit.com/blog-posts/2025/11/kingpin
+- Steam Community — *Wasteland stuck in jump bug* (reset avant une rampe) :
+  https://steamcommunity.com/app/1230800/discussions/0/1750150652077762789/
+
 ## Notes
 
 - Les pages communautaires (Fandom, guides de raccourcis) sont utilisées comme
