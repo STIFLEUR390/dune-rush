@@ -18,6 +18,20 @@ noms, personnages, circuits, items, musiques ou assets.
   visuels et règles (buggy « Riptide », circuit « Plage des Surfers », items
   « Turbo », « Boule de plage », « Huile », etc.).
 
+## État Godot (20/12/2026)
+
+Le projet Godot 4.8 est implémenté dans `godot/` : 5 circuits, 8 items,
+4 pilotes à spéciale, coupe Grand Prix, carrière 10 épreuves, contre-la-montre
++ fantôme, Drift Attack, écran partagé 2 joueurs, comportement hors-piste
+complet (tâche n°46), sans option payante (tâche n°47). Vérifié en headless :
+**1201 assertions logiques + 42 assertions d'intégration de scène**, exports
+Linux et Windows. Documentation : [ADR Godot](https://github.com/STIFLEUR390/dune-rush/blob/main/docs/adr-godot.md),
+[architecture Godot](https://github.com/STIFLEUR390/dune-rush/blob/main/docs/architecture-godot.md),
+[QA](https://github.com/STIFLEUR390/dune-rush/blob/main/docs/qa-godot.md),
+[builds](https://github.com/STIFLEUR390/dune-rush/blob/main/docs/builds-godot.md),
+[revue IP](https://github.com/STIFLEUR390/dune-rush/blob/main/docs/legal/ip-review.md),
+[zéro option payante](https://github.com/STIFLEUR390/dune-rush/blob/main/docs/legal/zero-paid-checklist.md).
+
 ## Source communautaire principale
 
 Le wiki communautaire **Beach Buggy Racing Wiki** (Fandom,

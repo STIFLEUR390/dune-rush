@@ -8,24 +8,35 @@ Ce fichier complète `~/.config/opencode/AGENTS.md` (global).
 - **Dune Rush** : jeu de course kart arcade **pour bureau et mobile** (style
   *Beach Buggy Racing* + inspirations Mario Kart), avec une IP originale
   (buggy « Riptide », circuit « Plage des Surfers », power-ups originaux).
-- **Orientation depuis le 2026-12-20** : le produit final est un jeu **desktop
-  (Windows/Linux/macOS) + mobile (Android/iOS)** sous **Godot 4.x / GDScript**,
-  **sans version web comme produit et sans mode en ligne/réseau**. Le prototype
-  PixiJS web ci-dessous est conservé comme référence (`web-prototype`). Voir
-  `docs/wiki/Feuille-de-route-Desktop-Mobile.md` et les tâches Kaneo n°24–47.
+- **Produit final (2026-12-20)** : jeu **desktop (Windows/Linux/macOS) +
+  mobile (Android/iOS)** sous **Godot 4.8 / GDScript typé** dans `godot/`,
+  **sans version web comme produit et sans mode en ligne/réseau**, **sans
+  aucune option payante**. Implémenté et vérifié en headless : 1201 assertions
+  logiques (`tests/test_runner.gd`) + 42 assertions d'intégration
+  (`tests/test_scene.gd`), exports Linux/Windows OK. Docs : `docs/adr-godot.md`,
+  `docs/architecture-godot.md`, `docs/qa-godot.md`, `docs/builds-godot.md`,
+  `docs/legal/`, `docs/backlog-v3.md`, `docs/release-godot.md`, `godot/README.md`.
 - **Wiki de design** : `docs/wiki/` (accueil `docs/wiki/Home.md`), publié aussi
   sur le **wiki GitHub** https://github.com/STIFLEUR390/dune-rush/wiki — Beach
   Buggy Racing, mécaniques Mario Kart, inspirations, comportement hors-piste et
-  feuille de route. Prochaine action produit : tâche Kaneo n°24 (ADR Godot).
-- **Prototype web (2026-12-19)** : vertical slice jouable et déployé sur
-  GitHub Pages. GDD, recherche, ADR, architecture, QA et backlog V2 dans
-  `docs/`. Course 3 tours, 4 IA, drift/mini-turbo, turbo start, 3 power-ups,
+  feuille de route.
+- **Prototype web (2026-12-19)** : vertical slice PixiJS conservé comme
+  référence/tag `web-prototype` (GDD, recherche, ADR, architecture, QA et
+  backlog V2 dans `docs/`, bilan `docs/bilan-web-prototype.md`). Déployé sur
+  GitHub Pages. Course 3 tours, 4 IA, drift/mini-turbo, turbo start, 3 power-ups,
   menus/HUD, audio synthétisé, sauvegarde locale, tactile mobile.
 - **Stack prototype web** : Vite + TypeScript strict + PixiJS `8.24` + `@pixi/3d`
   `0.2.0`, Vitest. Physique arcade custom (pas de WASM). Ombres désactivées,
   modèles allégés (`palm_low`, `coin_low`). Voir `docs/adr-rendu.md`.
 - **Commandes prototype** : `npm run dev`, `npm test` (25 tests), `npm run build`
   (`tsc --noEmit` + Vite), `npm run preview`, `npm run assets` (Sculta).
+- **Commandes Godot (produit final)** : `godot --version` (4.8-stable),
+  `godot --headless --path godot --import`,
+  `godot --headless --path godot --script res://tests/test_runner.gd`
+  (1201 assertions), `... res://tests/test_scene.gd` (42 assertions),
+  `godot --path godot`, exports `godot --headless --path godot --export-release "Linux" godot/build/linux/dune-rush.x86_64` (idem Windows Desktop). Piège :
+  `:=` depuis une expression Variant déclenche une erreur de parsing → typer
+  explicitement (`var x: float = ...`).
 - **Remote** : `origin` = `https://github.com/STIFLEUR390/dune-rush` (public).
   Site du prototype : `https://stifleur390.github.io/dune-rush/` (workflow
   `.github/workflows/deploy.yml`, publication automatique sur `main`).
@@ -35,6 +46,27 @@ Ce fichier complète `~/.config/opencode/AGENTS.md` (global).
 ```
 AGENTS.md
 README.md
+godot/                       # PRODUIT FINAL Godot 4.8 (GDScript)
+godot/project.godot          # config 4.8, GL Compatibility, 1280×720
+godot/export_presets.cfg     # Linux, Windows Desktop, macOS, Android, iOS (aucun preset Web)
+godot/scenes/Main.tscn       # scène principale
+godot/src/Main.gd            # machine d'écrans, boucle, entrées, audio, sauvegarde
+godot/src/core/*.gd          # Content, Tuning, TrackData, Kart, KartPhysics, KartAI, RaceState, Progression, SaveGame
+godot/src/ui/GameUI.gd       # écrans/HUD Control, tactile, safe areas
+godot/src/render/WorldView.gd# monde 3D, piste ArrayMesh, GLB Sculta, caméra, split-screen
+godot/src/AudioManager.gd    # audio procédural (bus Music/SFX, musiques, moteur, SFX)
+godot/tests/test_runner.gd   # 1201 assertions logiques headless
+godot/tests/test_scene.gd    # 42 assertions d'intégration Main.tscn
+godot/assets/models/*.glb    # 8 modèles Sculta importés
+docs/adr-godot.md            # décision Godot desktop + mobile
+docs/architecture-godot.md   # architecture et règles Godot
+docs/qa-godot.md             # QA headless + checklist manuelle
+docs/builds-godot.md         # presets d'export et CI
+docs/legal/                  # revue IP, checklist zéro payant, confidentialité
+docs/backlog-v3.md           # backlog V3 hors-ligne gratuit
+docs/release-godot.md        # préparation release (publication après accord)
+docs/bilan-web-prototype.md  # bilan du prototype PixiJS archivé
+.github/workflows/godot.yml  # CI tests + exports desktop/Android/iOS
 docs/gdd.md                  # Game Design Document + périmètre vertical slice
 docs/recherche-et-assets.md  # recherche BBR, décisions, commandes, coûts
 docs/adr-rendu.md            # décision rendu/physique (PixiJS + @pixi/3d)
@@ -43,8 +75,7 @@ docs/qa.md                   # preuves de tests et parcours agent-browser
 docs/backlog-v2.md           # backlog V2 historique (online abandonné, voir wiki)
 docs/wiki/Home.md            # wiki de design (BBR, Mario Kart, inspirations, roadmap)
 docs/wiki/*.md               # pages du wiki + sources
-docs/adr-godot.md            # (à créer, tâche n°24) décision Godot desktop+mobile
-index.html / src/            # jeu TypeScript (core/, game/, render/, ui.ts, main.ts)
+index.html / src/            # prototype TypeScript archivé (référence web-prototype)
 tests/                       # 25 tests Vitest
 scripts/build-assets.sh      # pipeline Sculta -> GLB + aperçus
 assets/models/sculta/*.sculta# scripts sources des modèles 3D

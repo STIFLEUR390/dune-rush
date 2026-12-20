@@ -4,20 +4,31 @@ Jeu de course kart arcade original (style *Beach Buggy Racing*, inspirations
 Mario Kart) : drift avec mini-turbo, tremplin, pièces « coquillage d'or » et
 power-ups.
 
-## Orientation du projet (20/12/2026)
+## Produit final — Godot 4.8 (bureau + mobile)
 
-- **Depuis le 20/12/2026** : cible **bureau (Windows/Linux/macOS) + mobile
-  (Android/iOS)** sous **Godot 4.x / GDScript**, **sans version web comme
+- **Cible** : bureau (Windows/Linux/macOS) + mobile (Android/iOS) sous **Godot
+  4.8 / GDScript typé** dans [`godot/`](godot/), **sans version web comme
   produit**, **sans mode en ligne ni en réseau** (solo + écran partagé local) et
   **sans aucune option payante** (pas d'IAP, pub, abonnement, monnaie premium
-  ni DLC payant ; tout se débloque en jouant). Le **prototype PixiJS ci-dessous**
-  (vertical slice web, 25 tests, déployé) reste la **référence de game feel** et
-  un tag d'archive (`web-prototype`).
-- **Wiki de design** : [`docs/wiki/Home.md`](docs/wiki/Home.md) — Beach Buggy
-  Racing, mécaniques Mario Kart, inspirations et feuille de route. Également
+  ni DLC payant ; tout se débloque en jouant).
+- **Implémenté** : 5 circuits, 8 items, 4 pilotes à spéciale, Course rapide,
+  Coupe Lagon, Contre-la-montre + fantôme local, Drift Attack, écran partagé
+  2 joueurs, Carrière 10 épreuves / 30 étoiles, comportement hors-piste complet
+  (tâche n°46), UI Control desktop/tactile + safe areas, audio procédural.
+- **Vérifié** : `godot --headless --path godot --script res://tests/test_runner.gd`
+  → **1201 assertions, 0 échec** ; `res://tests/test_scene.gd` → **42
+  assertions, 0 échec** ; exports Linux et Windows OK (voir
+  [`docs/qa-godot.md`](docs/qa-godot.md), [`docs/builds-godot.md`](docs/builds-godot.md)).
+- **Docs** : [`docs/adr-godot.md`](docs/adr-godot.md),
+  [`docs/architecture-godot.md`](docs/architecture-godot.md),
+  [`docs/legal/ip-review.md`](docs/legal/ip-review.md),
+  [`docs/legal/zero-paid-checklist.md`](docs/legal/zero-paid-checklist.md),
+  [`docs/backlog-v3.md`](docs/backlog-v3.md),
+  [`docs/release-godot.md`](docs/release-godot.md),
+  [`godot/README.md`](godot/README.md).
+- **Wiki de design** : [`docs/wiki/Home.md`](docs/wiki/Home.md) — également
   publié sur le **wiki GitHub** : https://github.com/STIFLEUR390/dune-rush/wiki
-- **Backlog actif** : tâches Kaneo **n°24 à n°47** (migration Godot, portage,
-  contenu, modes hors-ligne, builds desktop/mobile, QA, release). Roadmap :
+- **Backlog** : tâches Kaneo **n°24 à n°47** ; roadmap
   [`docs/wiki/Feuille-de-route-Desktop-Mobile.md`](docs/wiki/Feuille-de-route-Desktop-Mobile.md).
 
 ---
