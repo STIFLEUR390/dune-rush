@@ -2,6 +2,12 @@
 
 > Version 1.0 — 2026-12-19 — document de cadrage du **vertical slice** (tâche Kaneo n°1).
 > Toute modification du périmètre doit être reportée ici avant d'être codée.
+>
+> **Mise à jour 2026-12-20** : ce GDD décrit le contenu du prototype web PixiJS
+> (référence de game feel). La cible finale est désormais un jeu **bureau +
+> mobile sous Godot 4**, **sans web comme produit et sans mode en ligne ou en
+> réseau** (solo + écran partagé local uniquement). Voir le wiki
+> `docs/wiki/` et les tâches Kaneo n°24 à n°45.
 
 ## 1. Fiche résumé
 

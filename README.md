@@ -1,13 +1,25 @@
-# Dune Rush — jeu de course kart arcade dans le navigateur
+# Dune Rush
 
-Clone original « style Beach Buggy Racing » : course kart arcade sur une plage
-tropicale, drift avec mini-turbo, tremplin, pièces « coquillage d'or » et
-power-ups. 100 % TypeScript, **PixiJS 8 + `@pixi/3d` 0.2**, modèles 3D
-procéduraux **Sculta**, audio synthétisé WebAudio.
+Jeu de course kart arcade original (style *Beach Buggy Racing*, inspirations
+Mario Kart) : drift avec mini-turbo, tremplin, pièces « coquillage d'or » et
+power-ups.
 
-🎮 **Jouer en ligne : https://stifleur390.github.io/dune-rush/**
+## Orientation du projet (20/12/2026)
 
-## Lancer en local
+- **Cible finale : bureau (Windows/Linux/macOS) et mobile (Android/iOS)** sous
+  **Godot 4.x / GDScript**, **sans version web comme produit** et **sans mode
+  en ligne ni en réseau** (solo + écran partagé local uniquement).
+- Le **prototype PixiJS ci-dessous** (vertical slice web, 25 tests, déployé)
+  reste la **référence de game feel** et un tag d'archive (`web-prototype`).
+- **Wiki de design** : [`docs/wiki/Home.md`](docs/wiki/Home.md) — Beach Buggy
+  Racing, mécaniques Mario Kart, inspirations et feuille de route.
+- **Backlog actif** : tâches Kaneo **n°24 à n°45** (migration Godot, portage,
+  contenu, modes hors-ligne, builds desktop/mobile, QA, release). Roadmap :
+  [`docs/wiki/Feuille-de-route-Desktop-Mobile.md`](docs/wiki/Feuille-de-route-Desktop-Mobile.md).
+
+---
+
+# Prototype web PixiJS (référence)
 
 Prérequis : Node.js 20+ (testé Node 26), npm. Sculta n'est utile que pour
 régénérer les modèles 3D.

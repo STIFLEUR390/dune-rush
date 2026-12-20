@@ -1,0 +1,114 @@
+# Beach Buggy Racing — mécaniques de jeu
+
+Synthèse des mécaniques documentées par Vector Unit, les guides et les avis.
+Les éléments entre guillemets sont des termes officiels ou d'usage courant.
+
+## 1. Boucle de jeu
+
+- **Course** : 5 à 8 karts (selon opus/mode) sur un circuit fermé de plusieurs
+  tours ; départ avec décompte ; classement en direct ; arrivée + podium.
+- **Micro-boucle** : viser la corde, enchaîner les **drifts**, prendre les
+  **tremplins**, passer sur les zones de boost, ramasser **pièces** et
+  **boîtes à power-up**, utiliser ses items au bon moment.
+- **Méta** : pièces et étoiles/trophées → déverrouillage de pilotes, voitures,
+  peintures, autocollants et améliorations (selon opus). Dans *Island
+  Adventure*, une carte d'aventure relie les événements.
+- **Durée** : courses courtes (2–3 min) pensées pour le mobile et les sessions
+  rapides, avec relance immédiate.
+
+## 2. Conduite et sensations
+
+- **Physique arcade tout-terrain** : le kart adhère, glisse et saute de façon
+  exagérée mais prévisible ; les vibreurs, le sable, l'herbe ou la glace
+  modifient l'adhérence et la vitesse.
+- **Drift / power slide** : on déclenche un dérapage en tournant, on le
+  maintient dans la courbe, on le relâche pour bénéficier d'un boost (le
+  « mini-turbo » de la maison). C'est le principal outil pour aller vite.
+- **Tremplins et rampes** : les circuits comportent des sauts (souvent au-dessus
+  de l'eau ou d'un obstacle) qui raccourcissent le trajet ou donnent accès à
+  des raccourcis.
+- **Turbo start** : accélérer au bon moment pendant le décompte donne un boost
+  de départ (les guides de la série conseillent d'appuyer sur « Accélérer »
+  quand le feu passe au vert / au bon signal).
+- **Auto-accélération** optionnelle : pratique sur mobile et pour les nouveaux
+  joueurs ; le joueur gère alors surtout la direction, le drift et les items.
+- **Destructibilité** : dans l'esprit de *Beach Buggy Blitz*, certains décors
+  (barrières, objets, parfois véhicules) réagissent aux collisions.
+
+## 3. Power-ups
+
+- **Deux emplacements** : on peut stocker jusqu'à 2 items et choisir lequel
+  utiliser, ce qui crée du Mind game (garder une défense, préparer une
+  attaque).
+- **Tirs avant et arrière** : selon la situation, un item peut être utilisé
+  vers l'avant (attaque) ou vers l'arrière (piège, défense).
+- **Catégories** : la communauté range les 40+ items en **offensifs**
+  (projectiles, attaques ciblées), **défensifs** (boucliers, boosts,
+  protections) et **pièges** (huile, mines, obstacles). Voir
+  [BBR-Powerups](BBR-Powerups.md) pour les exemples et les leçons.
+- **Collection et amélioration** (surtout BBR2) : on débloque des power-ups,
+  on les améliore avec des ressources, et on compose un **deck personnalisé**
+  pour personnaliser sa stratégie.
+- **Boîtes à power-up** : réparties sur la piste, souvent en lignes ou
+  groupes, avec apparition aléatoire d'un item adapté à la position du
+  joueur (les derniers reçoivent plus d'items offensifs / de rattrapage).
+
+## 4. Circuits, raccourcis et dangers
+
+- **Structure** : circuits fermés, larges et lisibles, avec plusieurs lignes
+  possibles, virages qui récompensent le drift, sections de sable/eau/glace,
+  tremplins et zones de boost.
+- **Raccourcis risqués** : passages cachés (sous un pont, dans une grotte,
+  derrière une cascade, sur des tortues ou champignons, ponts de bois, etc.)
+  qui font gagner du temps mais exigent un saut précis ou un boost. Les guides
+  de raccourcis insistent sur le **risque** : rater le saut coûte souvent plus
+  cher que rester sur la piste.
+- **Dangers et créatures** : yétis, dragons, requins, pièges mobiles ou
+  déclencheurs selon les mondes ; ils ajoutent de la lecture et du timing.
+- **Thèmes** : voir [BBR-Circuits-Personnages](BBR-Circuits-Personnages.md).
+
+## 5. Modes et structure
+
+Selon les opus :
+
+- **Aventure / Carrière** : carte interactive, événements, étoiles, boutique
+  et déverrouillages (*Island Adventure*).
+- **Championnats** : suites de courses avec classement et trophées.
+- **Événements rapides** : Course, **Drift Attack** (marquer un maximum de
+  points en dérapant), **Firework Fury**, etc.
+- **Contre-la-montre** : meilleur temps / meilleur tour (selon opus).
+- **Défis quotidiens/hebdomadaires** et **tournois** (la partie tournois en
+  ligne de BBR2 n'est pas dans notre périmètre).
+- **Écran partagé local** : 2 à 4 joueurs sur un appareil (jusqu'à 8 joueurs
+  locaux en règles personnalisées dans *Island Adventure* ; 4 max sur
+  Switch/PlayStation). C'est un pilier de la série.
+- **Game Crafting** (*Island Adventure*) : règles personnalisées sauvegardables
+  (choix des power-ups, nombre de tours, modificateurs comme Bouncy Tires,
+  Rocket Boost, Police Chase permanente…). Excellent exemple de rejouabilité
+  locale, sans serveur.
+
+## 6. Difficulté, accessibilité et équilibrage
+
+- **4 difficultés** dans *Island Adventure* (relaxed, normal, hard, very
+  hard), modifiables en cours de jeu, avec **handicaps individuels** pour que
+  des joueurs de niveaux différents jouent ensemble.
+- **Auto-accélération**, aides à la conduite et contrôle tactile simplifié.
+- **Rubber-banding** discret : les adversaires reviennent ou ralentissent
+  légèrement pour garder la course disputée (les guides parlent de courses
+  « serrées » et de « comeback » via items).
+
+## 7. Ce qu'on retient pour Dune Rush
+
+| Mécanique BBR | Décision Dune Rush | Tâche Kaneo |
+|---|---|---|
+| Drift + boost à la relâche | Déjà dans le prototype (2 paliers) ; à porter et équilibrer en Godot, avec test de 3e palier | n°28 |
+| Turbo start | Conservé (fenêtre 0,25 s + calage) | n°28 |
+| 2 slots + usage avant/arrière | Conservé et étendu (8–10 items, contre-jeux) | n°29, n°35 |
+| Distribution pondérée par position | Déjà présente (dernier = plus de turbo/boule) ; à raffiner | n°29, n°35 |
+| Pilotes à capacité spéciale | 3–4 pilotes avec spéciale chargée (inspiration BBR/MK) | n°35 |
+| Raccourcis risqués + hazards | 4 circuits supplémentaires avec tremplins, raccourcis, barils, créatures originales | n°34 |
+| Auto-accélération, difficultés, handicaps | Options d'accessibilité desktop/mobile + 4e difficulté | n°31, n°39 |
+| Écran partagé local | Mode 2 joueurs local (hors-ligne) | n°36 |
+| Drift Attack, contre-la-montre + fantôme | Modes hors-ligne avec sauvegarde locale | n°36 |
+| Deck améliorable / boutique | Plus tard (backlog V3), après validation du cœur de jeu | n°45 |
+| Online, tournois en ligne | **Exclus** (pas de réseau) | — |
